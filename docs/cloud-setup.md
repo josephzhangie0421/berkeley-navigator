@@ -2,12 +2,12 @@
 
 No production deployment or paid resource creation is implied by these commands. Approve the configuration and cost before executing resource creation. Never paste credentials into chat, tracked files, command arguments, or workflow logs.
 
-## Verified account state (2026-11-22)
+## Account and deployment state (2026-12-03)
 
 - Repository: `josephzhangie0421/berkeley-navigator`, private, default branch `main`.
-- Working branch: `redesign/fastapi-gemini-mvp`.
+- Merged baseline: `main` at `cbf384a`; single-App-Service deployment branch: `deploy/single-app-service`.
 - GitHub CLI and SSH remote authentication both verified; Actions enabled.
-- Azure: enabled `Azure for Students` subscription `fe08ef46-8061-44a2-a5d0-1212e4a2d673`, selected by the existing CLI login. No resources were listed during the initial check.
+- Azure: enabled `Azure for Students` subscription `fe08ef46-8061-44a2-a5d0-1212e4a2d673`, selected by the existing CLI login. The existing `rg-berkeley-navigator-dev` resource group is in `westus2`; keep it there. Resource group location does not constrain resource locations.
 - Supabase CLI initially returned an empty project list. A development project and private database configuration are pending user setup.
 - No Gemini key was configured during the initial test run.
 
@@ -33,7 +33,7 @@ To set environment secrets without command-line values:
 
 The script prompts invisibly and passes secret contents through stdin to `gh secret set`. Blank input skips a secret. Never use `gh secret set --body ACTUAL_SECRET` in command history.
 
-Deployment environment variables (non-secret): `AZURE_CLIENT_ID`, `AZURE_TENANT_ID`, `AZURE_SUBSCRIPTION_ID`, `AZURE_WEBAPP_NAME`, `API_BASE_URL`, optional `GEMINI_MODEL`, and `DEPLOY_ENABLED`. Deployment secret: `AZURE_STATIC_WEB_APPS_API_TOKEN`. Keep development and production values separate. The frontend gets only `API_BASE_URL`.
+Deployment environment variables (non-secret): `AZURE_CLIENT_ID`, `AZURE_TENANT_ID`, `AZURE_SUBSCRIPTION_ID`, `AZURE_WEBAPP_NAME`, and `DEPLOY_ENABLED`. Keep development and production values separate. The frontend uses its own origin; `API_BASE_URL` and `AZURE_STATIC_WEB_APPS_API_TOKEN` are not required. The GitHub secret helper is only for optional live-integration credentials. Set backend secrets separately with the Azure helper below.
 
 ## Supabase
 
@@ -64,19 +64,21 @@ az account list --query '[].{name:name,id:id,isDefault:isDefault}' -o table
 az account set --subscription fe08ef46-8061-44a2-a5d0-1212e4a2d673
 ```
 
-Proposed development configuration in `infra/development.parameters.json`:
+The Azure for Students subscription allows only `swedencentral`, `francecentral`, `denmarkeast`, `norwayeast`, and `northcentralus`; none supports Static Web Apps. Development therefore uses one Linux B1 App Service in `northcentralus` for both the FastAPI API and the frontend.
+
+Approved development configuration in `infra/development.parameters.json`:
 
 | Item | Proposed value |
 | --- | --- |
 | Resource group | `rg-berkeley-navigator-dev` |
-| Region | `westus2` |
+| Resource region | `northcentralus` (resource group remains in `westus2`) |
 | API | `berkeley-navigator-dev-api-jz` |
 | App Service | Linux B1, one instance, Python 3.14, HTTPS-only, TLS 1.2+, FTP disabled |
-| Static Web Apps | `berkeley-navigator-dev-web-jz`, Free tier |
+| Frontend | Served by FastAPI from `/home/site/wwwroot/frontend`, same HTTPS origin |
 | Database | Supabase development project, separately configured |
 | Telemetry/add-ons | No Application Insights, container registry, or paid add-ons provisioned |
 
-Microsoft's public retail API returned **$0.017/hour**, approximately **$12.41/730 hours**, for Linux B1 in West US 2. This excludes taxes, bandwidth and other usage; credits/discounts and subscription availability are account-specific. `scripts/azure_estimate.py` refreshes that quote. Student credits are not a guarantee of zero cost. F1 is an alternative only if supported by the selected subscription/region; it sleeps and has tighter limits. The supplied proposal uses B1.
+Microsoft's public retail API returned **$0.018/hour**, approximately **$13.14/730 hours**, for Linux B1 in North Central US (refreshed 2026-12-03). This excludes taxes, bandwidth and other usage; credits/discounts and subscription availability are account-specific. `scripts/azure_estimate.py` refreshes that quote. Student credits are not a guarantee of zero cost. F1 is an alternative only if supported by the selected subscription/region; it sleeps and has tighter limits. The supplied proposal uses B1.
 
 Compile without creating resources:
 
@@ -87,12 +89,12 @@ az bicep build --file infra/main.bicep
 After explicit resource approval only:
 
 ```sh
-az group create --name rg-berkeley-navigator-dev --location westus2
+# Reuse the existing rg-berkeley-navigator-dev resource group.
 az deployment group what-if --resource-group rg-berkeley-navigator-dev --template-file infra/main.bicep --parameters infra/development.parameters.json
 az deployment group create --resource-group rg-berkeley-navigator-dev --template-file infra/main.bicep --parameters infra/development.parameters.json
 ```
 
-Review what-if before create. Names must be available; changes in region/SKU/cost require renewed review. Outputs contain frontend/API URLs, not secrets.
+Review what-if before create. Names must be available; changes in region/SKU/cost require renewed review. The `apiUrl` output is the shared frontend/API URL and contains no secrets. The template provisions only a Linux App Service plan and Web App. `FRONTEND_DIR` points to `/home/site/wwwroot/frontend`; `CORS_ORIGINS` names the app’s own HTTPS origin.
 
 Set `DATABASE_URL` to the restricted Supabase reader URI and `GEMINI_API_KEY` through private prompts:
 
@@ -102,7 +104,7 @@ Set `DATABASE_URL` to the restricted Supabase reader URI and `GEMINI_API_KEY` th
 
 For App Service deployment, configure a Microsoft Entra application/service principal with GitHub OIDC federation scoped to `repo:josephzhangie0421/berkeley-navigator:environment:development`, audience `api://AzureADTokenExchange`, issuer `https://token.actions.githubusercontent.com`. Grant the deployment identity the narrow resource scope needed for this App Service; do not grant subscription-wide Owner. Record client, tenant and subscription IDs as environment variables. This trust/role configuration is not performed until the approved resources exist.
 
-Store the Static Web Apps deployment token privately in the matching GitHub environment. Never print it in chat or CLI logs. `scripts/cloud_secrets.py` accepts it with a hidden prompt. Configure exact CORS origin from the created Static Web App. Then, after deployment approval, set `DEPLOY_ENABLED=true` and manually dispatch `.github/workflows/deploy.yml` for `development` on the redesign branch. The deployment runs tests first. Check `/api/ready`, UI search, citations and a real Gemini request after deployment.
+The deployment workflow copies `frontend/` alongside the backend into the App Service package. No frontend config rewrite or Static Web Apps deployment is needed. After deployment approval, set `DEPLOY_ENABLED=true` and manually dispatch `.github/workflows/deploy.yml` for `development` on `deploy/single-app-service` to verify before merging. The deployment runs tests first. Check `/`, `/api/health`, `/api/ready`, course search and a real Gemini request (`mode=gemini`) after deployment. Do not merge the PR until separately approved.
 
 Production requires separate resources/credentials, protection rules, catalog review, cost review and explicit approval. The current work does not authorize a production deployment.
 

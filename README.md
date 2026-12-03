@@ -60,7 +60,7 @@ Run in two terminals:
 .venv/bin/python -m http.server 8080 --bind 127.0.0.1 --directory frontend
 ```
 
-Open http://localhost:8080. FastAPI's API documentation is at http://localhost:8000/docs. `frontend/js/config.js` contains the public backend origin only. Never put a key or database URL there.
+Open http://localhost:8080. FastAPI's API documentation is at http://localhost:8000/docs. `frontend/js/config.js` uses `http://localhost:8000` only on localhost/127.0.0.1 port 8080, and otherwise uses the same origin. For a single local server, set `FRONTEND_DIR=frontend` when starting Uvicorn and open http://localhost:8000. Never put a key or database URL there.
 
 ## Review and publish
 
@@ -121,5 +121,7 @@ The student can mark their course list complete. Otherwise unlisted courses yiel
 ## Cloud setup and delivery
 
 See [cloud setup](docs/cloud-setup.md), [architecture](docs/architecture.md), and [implementation report](docs/implementation-report.md).
+
+The Azure for Students subscription allows only `swedencentral`, `francecentral`, `denmarkeast`, `norwayeast`, and `northcentralus`; none supports Static Web Apps. Development therefore uses one Linux B1 App Service in `northcentralus` for both the FastAPI API and the frontend. FastAPI mounts the configured `FRONTEND_DIR` after all API routes; deployed files live at `/home/site/wwwroot/frontend`.
 
 GitHub Actions runs tests on pushes/PRs. Azure deployment is manual, runs CI first, and requires an environment variable `DEPLOY_ENABLED=true` plus configured credentials. Keep that variable unset until resource and deployment approval. There is no auto-deployment to production and no auto-publication of academic records.

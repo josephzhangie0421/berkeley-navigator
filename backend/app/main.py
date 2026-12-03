@@ -1,7 +1,9 @@
 from contextlib import asynccontextmanager
+from pathlib import Path
 from fastapi import FastAPI, HTTPException, Query, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
+from fastapi.staticfiles import StaticFiles
 from psycopg.rows import dict_row
 from psycopg_pool import ConnectionPool
 from app.settings import Settings
@@ -51,6 +53,16 @@ def create_app(settings=None, catalog=None, model=None):
         response = await call_next(request)
         response.headers['Cache-Control']='no-store'
         response.headers['X-Content-Type-Options']='nosniff'
+        return response
+
+    @app.middleware('http')
+    async def frontend_security(request, call_next):
+        response = await call_next(request)
+        if request.url.path != '/api' and not request.url.path.startswith('/api/'):
+            response.headers['Content-Security-Policy'] = (
+                "default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; "
+                "img-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'")
+            response.headers['Referrer-Policy'] = 'strict-origin-when-cross-origin'
         return response
 
     @app.exception_handler(Exception)
@@ -104,6 +116,13 @@ def create_app(settings=None, catalog=None, model=None):
     @app.post('/api/chat',response_model=ChatResponse)
     async def conversation(request:ChatRequest):
         return await chat(request,repository(),settings,app.state.model)
+    if settings.frontend_dir and Path(settings.frontend_dir).is_dir():
+        # Reserve unknown API paths before the root static mount, including files named api/*.
+        @app.api_route('/api/{path:path}', methods=['GET', 'HEAD', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'], include_in_schema=False)
+        def unknown_api(path: str):
+            raise HTTPException(404, 'Not Found')
+
+        app.mount('/', StaticFiles(directory=settings.frontend_dir, html=True), name='frontend')
     return app
 
 
