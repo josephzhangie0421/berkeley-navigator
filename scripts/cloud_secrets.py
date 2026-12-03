@@ -14,7 +14,7 @@ g=sub.add_parser('github');g.add_argument('--repo',required=True);g.add_argument
 a=sub.add_parser('azure');a.add_argument('--resource-group',required=True);a.add_argument('--app',required=True)
 args=p.parse_args()
 if args.command=='github':
-    for name in ['TEST_DATABASE_URL','GEMINI_API_KEY','AZURE_STATIC_WEB_APPS_API_TOKEN']:
+    for name in ['TEST_DATABASE_URL','GEMINI_API_KEY']:
         value=getpass.getpass(f'{name} (hidden; blank to skip): ')
         if value:
             subprocess.run(['gh','secret','set',name,'--repo',args.repo,'--env',args.environment],input=value,text=True,check=True,stdout=subprocess.DEVNULL)

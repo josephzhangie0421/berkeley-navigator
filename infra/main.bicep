@@ -1,9 +1,8 @@
 // Provision only after explicit approval. No credentials in this template.
-param location string = 'westus2'
+param location string = 'northcentralus'
 @allowed(['development', 'production'])
 param environmentName string = 'development'
 param apiName string
-param staticName string
 param planName string = '${apiName}-plan'
 @allowed(['F1', 'B1'])
 param sku string = 'B1'
@@ -13,12 +12,6 @@ resource plan 'Microsoft.Web/serverfarms@2023-12-01' = {
   kind: 'linux'
   sku: { name: sku, tier: sku == 'F1' ? 'Free' : 'Basic', capacity: 1 }
   properties: { reserved: true }
-}
-resource frontend 'Microsoft.Web/staticSites@2023-12-01' = {
-  name: staticName
-  location: location
-  sku: { name: 'Free', tier: 'Free' }
-  properties: { }
 }
 resource api 'Microsoft.Web/sites@2023-12-01' = {
   name: apiName
@@ -38,11 +31,11 @@ resource api 'Microsoft.Web/sites@2023-12-01' = {
       appSettings: [
         { name: 'SCM_DO_BUILD_DURING_DEPLOYMENT', value: 'true' }
         { name: 'APP_ENV', value: environmentName }
-        { name: 'CORS_ORIGINS', value: 'https://${frontend.properties.defaultHostname}' }
+        { name: 'CORS_ORIGINS', value: 'https://${apiName}.azurewebsites.net' }
+        { name: 'FRONTEND_DIR', value: '/home/site/wwwroot/frontend' }
         { name: 'GEMINI_MODEL', value: 'gemini-3.5-flash-lite' }
       ]
     }
   }
 }
 output apiUrl string = 'https://${api.properties.defaultHostName}'
-output frontendUrl string = 'https://${frontend.properties.defaultHostname}'

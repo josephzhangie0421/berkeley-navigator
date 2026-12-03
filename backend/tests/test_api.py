@@ -58,3 +58,37 @@ async def test_real_sql_api(database,candidate):
         assert response.status_code==200 and response.json()[0]['course_code']=='COMPSCI 170'
         response=await client.post('/api/prerequisites/check',json={'course_code':'CS170','catalog_year':'2026-2027','profile':{'complete':True,'completed_courses':['CS61B','CS70']}})
         assert response.status_code==200 and response.json()['evaluation']['outcome']=='satisfied'
+
+
+async def test_hosted_frontend_preserves_api(tmp_path, fake_catalog):
+    index = '<!doctype html><title>Navigator test</title>'
+    (tmp_path / 'index.html').write_text(index)
+    (tmp_path / 'api').mkdir()
+    (tmp_path / 'api' / 'unknown').write_text('must not serve static files under /api')
+    app = create_app(Settings(frontend_dir=str(tmp_path)), catalog=fake_catalog)
+    async with httpx.AsyncClient(transport=httpx.ASGITransport(app=app), base_url='http://test') as client:
+        response = await client.get('/')
+        assert response.status_code == 200
+        assert response.text == index
+        assert response.headers['content-type'].startswith('text/html')
+        assert response.headers['content-security-policy'] == (
+            "default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; "
+            "img-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'")
+        assert response.headers['referrer-policy'] == 'strict-origin-when-cross-origin'
+        response = await client.get('/api/health')
+        assert response.status_code == 200
+        assert response.json()['status'] == 'ok'
+        assert response.headers['content-type'] == 'application/json'
+        assert 'content-security-policy' not in response.headers
+        response = await client.get('/api/unknown')
+        assert response.status_code == 404
+        assert response.json() == {'detail': 'Not Found'}
+        assert response.headers['content-type'] == 'application/json'
+
+
+@pytest.mark.parametrize('directory', ['', 'missing'])
+async def test_frontend_disabled_without_existing_directory(tmp_path, directory):
+    app = create_app(Settings(frontend_dir=str(tmp_path / directory) if directory else ''))
+    async with httpx.AsyncClient(transport=httpx.ASGITransport(app=app), base_url='http://test') as client:
+        assert (await client.get('/')).status_code == 404
+        assert (await client.get('/api/health')).status_code == 200
