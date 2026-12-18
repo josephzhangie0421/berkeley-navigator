@@ -14,7 +14,7 @@ The previous Next.js/Express implementation, its original data and tests are pre
 - Bounded native tool calling, validated arguments, timeouts, and real SQL fallback when Gemini is unavailable.
 - Staging, review and transactional publication; direct database corrections with a full edit history.
 
-**Data status:** 21 courses were reviewed by Claude against the official 2026-2027 catalog on 2026-12-17 (`database/seeds/reviewed-2026-12-17.json`) and are ready to publish with `publish-file`; human spot-checks are pending (see `docs/ai-review-2026-12-17.md`). Synthetic records are used only in isolated tests. No live seats, enrollment guarantees, grade inference, or degree audit is implemented.
+**Data status:** 51 courses, 55 Class Search offerings and 87 informal-knowledge records were collected and AI-reviewed on 2026-12-17 and are ready to publish (see below). Human spot-checks are pending. Synthetic records are used only in isolated tests. No live seats, enrollment guarantees, grade inference, or degree audit is implemented.
 
 ## Interactive local demo
 
@@ -62,20 +62,30 @@ Run in two terminals:
 
 Open http://localhost:8080. FastAPI's API documentation is at http://localhost:8000/docs. `frontend/js/config.js` uses `http://localhost:8000` only on localhost/127.0.0.1 port 8080, and otherwise uses the same origin. For a single local server, set `FRONTEND_DIR=frontend` when starting Uvicorn and open http://localhost:8000. Never put a key or database URL there.
 
-## AI review and direct database edits
+## Knowledge sources and publishing
 
-Course data can be reviewed by Claude against the official catalog and published in bulk; a human then spot-checks and corrects rows directly in the database. See [the 2026-12-17 AI review](docs/ai-review-2026-12-17.md).
+Three kinds of data, all reviewed by Claude and published with `reviewed_by = 'Claude (AI)'`; people spot-check afterwards and correct rows directly in the database.
+
+| Data | File | Command |
+| --- | --- | --- |
+| Official catalog (51 CS, Data Science, Statistics and supporting courses, 2026-2027) | `database/seeds/reviewed-catalog.json` | `manage.py publish-file FILE --reviewer 'Claude (AI)'` |
+| Official class schedule (Berkeley Class Search: instructors, meeting times, official workload, class notes, enrollment rules, reserved-seat rules; Spring 2027, plus the latest term for courses not offered then) | `database/seeds/class-offerings-2026-12-17.jsonl` | `manage.py publish-offerings FILE --reviewer 'Claude (AI)'` |
+| Informal and practical knowledge (department enforcement policy, Berkeleytime grade data, HKN student course guides, instructor course sites) | `database/seeds/insights-2026-12-17.json` | `manage.py publish-insights FILE --reviewer 'Claude (AI)'` |
 
 ```sh
 .venv/bin/python scripts/manage.py migrate
-.venv/bin/python scripts/manage.py publish-file database/seeds/reviewed-2026-12-17.json --reviewer 'Claude (AI)'
+.venv/bin/python scripts/manage.py publish-file database/seeds/reviewed-catalog.json --reviewer 'Claude (AI)'
+.venv/bin/python scripts/manage.py publish-offerings database/seeds/class-offerings-2026-12-17.jsonl --reviewer 'Claude (AI)'
+.venv/bin/python scripts/manage.py publish-insights database/seeds/insights-2026-12-17.json --reviewer 'Claude (AI)'
 ```
 
-`publish-file` stages and publishes every candidate in the file in one transaction. Students see AI-reviewed and human-reviewed courses the same way.
+All three commands are idempotent. The class schedule stores no live seat, enrollment or waitlist counts. See [the 2026-12-17 AI review](docs/ai-review-2026-12-17.md) for method and judgment calls.
 
-**Correcting data:** edit rows directly (for example in the Supabase table editor, schema `navigator`): `course_versions` (title, description, units), `requirement_versions` (`raw_text`, `expression`), `course_aliases`, `evidence`. Changes are live immediately. Every update or delete is saved in `edit_history` with the old and new row, so nothing is lost. When you have checked a course, set its `course_versions.reviewed_by` to your name. Courses not yet checked by a person: `SELECT course_code FROM navigator.published_courses WHERE reviewed_by = 'Claude (AI)';`. To hide a course, set its evidence `verification_status` to `stale`.
+**Correcting data:** edit rows directly (for example in the Supabase table editor, schema `navigator`): `course_versions`, `requirement_versions`, `course_aliases`, `evidence`, `class_offerings`, `course_insights`. Changes are live immediately and every update or delete is saved in `edit_history`. Set `status='hidden'` to hide an insight or offering; set an evidence row's `verification_status` to `stale` to hide a course. After editing an `expression` by hand, run `manage.py check`.
 
-After editing an `expression` by hand, run `.venv/bin/python scripts/manage.py check`. A rule that does not parse is shown to students as "unknown" instead of failing.
+## How answers work
+
+Gemini calls read-only tools (`get_course`, `search_courses`, `check_prerequisites`, `get_evidence`, `get_class_offerings`, `get_course_insights`) and then writes the answer. It may reason and recommend; factual statements carry citations: `[O#]` official catalog evidence, `[S#]` Class Search schedule data, `[I#]` informal knowledge. The server keeps only citations to records retrieved in that turn, removes URLs it did not retrieve, and flags course codes mentioned without retrieved data. Prerequisite checks report the official status separately from how enrollment is actually enforced. Documented former numbers and cross-listings (for example MATH 1A for MATH 51) count when checking prerequisites. Without a Gemini key the app runs in records-only mode.
 
 ## Review and publish one candidate
 

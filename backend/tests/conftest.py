@@ -5,7 +5,7 @@ import uuid
 import pytest
 from dotenv import load_dotenv
 load_dotenv(override=False)
-from app.models.contracts import Course, Evidence, Requirement
+from app.models.contracts import Course, Evidence, Insight, Requirement
 from app.services.ingestion import Candidate
 
 
@@ -33,8 +33,19 @@ def sample_course():
 
 
 @pytest.fixture
-def fake_catalog(sample_course):
+def sample_insight():
+    return Insight(id=5,course_codes=['COMPSCI 170'],subjects=[],topic='workload',
+      summary='Synthetic: one student described the problem sets as time-consuming.',source_kind='student_discussion',
+      scope='individual',source_url='https://example.org/thread',source_title='Synthetic thread',
+      source_date='2026-01-10',collected_at='2026-12-17T00:00:00+00:00')
+
+
+@pytest.fixture
+def fake_catalog(sample_course,sample_insight):
     class Fake:
+        def insights(self,codes,topic=None,limit=40):
+            hit='COMPSCI 170' in codes and topic in (None,'workload')
+            return [sample_insight] if hit else []
         def get(self,code,year):
             return sample_course if code=='COMPSCI 170' and year=='2026-2027' else None
         def search(self,query,year,limit=8):

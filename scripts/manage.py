@@ -13,6 +13,8 @@ from psycopg.rows import dict_row
 from app.settings import Settings
 from app.models.contracts import Expression
 from app.services.ingestion import Candidate, stage, publish
+from app.services.insights import InsightCandidate, publish_insights
+from app.services.offerings import OfferingCandidate, publish_offerings
 
 ROOT=Path(__file__).resolve().parents[1]
 
@@ -60,12 +62,20 @@ def main():
     p=sub.add_parser('publish-file',help='Stage and publish every candidate in a JSON file in one transaction')
     p.add_argument('file');p.add_argument('--reviewer',required=True)
     sub.add_parser('check',help='Validate published rules after direct database edits')
+    p=sub.add_parser('publish-offerings',help='Validate and publish Class Search offerings from a JSON Lines file (idempotent)')
+    p.add_argument('file');p.add_argument('--reviewer',required=True)
+    p=sub.add_parser('publish-insights',help='Validate and publish informal-knowledge records from a JSON file (idempotent)')
+    p.add_argument('file');p.add_argument('--reviewer',required=True)
     args=parser.parse_args()
     if args.command in ('validate','stage','publish-file'):
         raw=json.loads(Path(args.file).read_text());raw=raw if isinstance(raw,list) else [raw]
         candidates=[Candidate.model_validate(c) for c in raw]
         if args.command=='validate':
             print(f'Validated {len(candidates)} candidates; validation does not approve academic facts.');return
+    if args.command=='publish-offerings':
+        offerings=[OfferingCandidate.model_validate_json(l) for l in Path(args.file).read_text().splitlines() if l.strip()]
+    if args.command=='publish-insights':
+        insights=[InsightCandidate.model_validate(x) for x in json.loads(Path(args.file).read_text())]
     settings=Settings()
     url=settings.migration_database_url or settings.database_url
     if not url:
@@ -91,7 +101,16 @@ def main():
         elif args.command=='publish-file':
             with conn.transaction():
                 for candidate in candidates:
-                    print(candidate.course_code,'-> published version',publish(conn,stage(conn,candidate),args.reviewer,candidate.course_code))
+                    cid=stage(conn,candidate)
+                    if conn.execute('SELECT status FROM ingestion_candidates WHERE id=%s',(cid,)).fetchone()['status']=='published':
+                        print(candidate.course_code,'unchanged');continue
+                    print(candidate.course_code,'-> published version',publish(conn,cid,args.reviewer,candidate.course_code))
+        elif args.command=='publish-offerings':
+            added,skipped=publish_offerings(conn,offerings,args.reviewer)
+            print(f'Published {added} offering(s); {skipped} already present.')
+        elif args.command=='publish-insights':
+            added,skipped=publish_insights(conn,insights,args.reviewer)
+            print(f'Published {added} insight(s); {skipped} already present.')
         elif args.command=='check':
             problems=check(conn)
             for line in problems: print(line)
@@ -100,6 +119,8 @@ def main():
         elif args.command=='status':
             print(json.dumps(conn.execute('SELECT status,count(*) FROM ingestion_candidates GROUP BY status').fetchall()))
             print('Published courses:',conn.execute('SELECT count(*) AS n FROM published_courses').fetchone()['n'])
+            print('Published offerings:',conn.execute('SELECT count(*) AS n FROM published_offerings').fetchone()['n'])
+            print('Published insights:',conn.execute('SELECT count(*) AS n FROM published_insights').fetchone()['n'])
 
 
 if __name__=='__main__':

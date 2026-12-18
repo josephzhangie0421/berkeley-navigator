@@ -1,0 +1,1220 @@
+[
+ {
+  "course_codes": [],
+  "subjects": [
+   "COMPSCI"
+  ],
+  "topic": "enforcement",
+  "summary": "EECS says prerequisites for CS classes are generally strongly recommended and not formally enforced, unless the class notes on classes.berkeley.edu say otherwise. Formally enforced prerequisites block enrollment without a C- or better; informally enforced ones let students enroll but may drop them before classes start. Students who want an exception should contact the instructor.",
+  "source_kind": "department_policy",
+  "scope": "department",
+  "source_url": "https://eecs.berkeley.edu/resources/undergrads/cs/enrollment-policy/",
+  "source_title": "EECS: CS course enrollment policy",
+  "collected_at": "2026-12-18T00:40:00Z"
+ },
+ {
+  "course_codes": [],
+  "subjects": [
+   "COMPSCI"
+  ],
+  "topic": "enforcement",
+  "summary": "All upper-division CS enrollments are restricted by major. Only CS 168 and CS 188 are open to any UC Berkeley undergraduate; declared CS, EECS and ECE majors can enroll in Phase 1; Data Science majors get reserved seats in specific classes; undeclared L&S students cannot enroll or waitlist during the academic year.",
+  "source_kind": "department_policy",
+  "scope": "department",
+  "source_url": "https://eecs.berkeley.edu/resources/undergrads/cs/enrollment-policy/",
+  "source_title": "EECS: CS course enrollment policy",
+  "collected_at": "2026-12-18T00:40:00Z"
+ },
+ {
+  "course_codes": [],
+  "subjects": [
+   "EECS",
+   "ELENG"
+  ],
+  "topic": "enforcement",
+  "summary": "EECS says prerequisites for EECS and EE classes are generally strongly recommended rather than formally enforced. Some classes enforce them formally (the system blocks enrollment without a C- or better); the class notes on classes.berkeley.edu say which. For exceptions to informally enforced prerequisites, contact the instructor.",
+  "source_kind": "department_policy",
+  "scope": "department",
+  "source_url": "https://eecs.berkeley.edu/resources/undergrads/faqs/getting-into-ee-classes",
+  "source_title": "EECS: Getting into EE classes",
+  "collected_at": "2026-12-18T00:40:00Z"
+ },
+ {
+  "course_codes": [],
+  "subjects": [
+   "DATA"
+  ],
+  "topic": "enforcement",
+  "summary": "CDSS enforces prerequisites and corequisites for most Data classes and allows only the substitutions it lists; it states it does not consider other exceptions. Requests to clear an approved substitute must be submitted before Phase 1 and usually take 1-2 business days. Prerequisites need a C- or better; a prerequisite in progress at Berkeley counts for enrolling in the next semester.",
+  "source_kind": "department_policy",
+  "scope": "department",
+  "source_url": "https://cdss.berkeley.edu/classes-enrollment-info",
+  "source_title": "CDSS: Getting into Data classes",
+  "collected_at": "2026-12-18T00:40:00Z"
+ },
+ {
+  "course_codes": [
+   "DATA C100"
+  ],
+  "subjects": [],
+  "topic": "enforcement",
+  "summary": "For enrolling in Data C100 only, CDSS accepts Stat 21, W21, 135, PH 142 or IndEng 165 in place of Data C8 when combined with CS 61A or Data C88C (these do not count for the Data Science major); CS 47A plus an approved transfer course can replace CS 61A; Stat 89A or Math 91 (Fall 2022) satisfied the linear-algebra corequisite.",
+  "source_kind": "department_policy",
+  "scope": "department",
+  "source_url": "https://cdss.berkeley.edu/classes-enrollment-info",
+  "source_title": "CDSS: Getting into Data classes",
+  "collected_at": "2026-12-18T00:40:00Z"
+ },
+ {
+  "course_codes": [],
+  "subjects": [
+   "STAT"
+  ],
+  "topic": "enforcement",
+  "summary": "Statistics says most of its courses have prerequisites that students are responsible for satisfying, but only select courses have them enforced by the enrollment system. Enforced courses have enrollment appeal forms; an approved appeal receives a permission number.",
+  "source_kind": "department_policy",
+  "scope": "department",
+  "source_url": "https://statistics.berkeley.edu/node/7363",
+  "source_title": "Statistics: Course enrollment information",
+  "term": "Fall 2026",
+  "collected_at": "2026-12-18T00:40:00Z"
+ },
+ {
+  "course_codes": [
+   "STAT 151A",
+   "STAT 154"
+  ],
+  "subjects": [],
+  "topic": "enforcement",
+  "summary": "For Fall 2026, Statistics listed STAT 151A (STAT 135) and STAT 154 (MATH 53, MATH 54, and STAT 135 or Data C100 plus C140) among the few courses whose prerequisites the enrollment system enforces, each with an appeal form.",
+  "source_kind": "department_policy",
+  "scope": "department",
+  "source_url": "https://statistics.berkeley.edu/node/7363",
+  "source_title": "Statistics: Course enrollment information",
+  "term": "Fall 2026",
+  "collected_at": "2026-12-18T00:40:00Z"
+ },
+ {
+  "course_codes": [
+   "STAT 134",
+   "DATA C140",
+   "EECS 126"
+  ],
+  "subjects": [],
+  "topic": "equivalence",
+  "summary": "For the Statistics major probability core, the department accepts STAT 134 or DATA C140, with EECS 126 or MATH 106 as alternatives.",
+  "source_kind": "department_policy",
+  "scope": "department",
+  "source_url": "https://statistics.berkeley.edu/academics/undergrad/major/upper-division-requirements-core-and-electives",
+  "source_title": "Statistics major: core and electives",
+  "collected_at": "2026-12-18T00:45:00Z"
+ },
+ {
+  "course_codes": [
+   "STAT 134",
+   "DATA C140",
+   "EECS 126"
+  ],
+  "subjects": [],
+  "topic": "equivalence",
+  "summary": "The Data Science major probability requirement can be met by DATA/STAT C140, EECS 126, IND ENG 172, MATH 106 or STAT 134.",
+  "source_kind": "department_policy",
+  "scope": "department",
+  "source_url": "https://cdss.berkeley.edu/dsus/academics/requirements-upper-division",
+  "source_title": "Data Science major: upper-division requirements",
+  "collected_at": "2026-12-18T00:45:00Z"
+ },
+ {
+  "course_codes": [
+   "MATH 51"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in MATH 51 is B (2.900 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=MATH%3B114496",
+  "source_title": "Berkeleytime grade distribution: MATH 51",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "MATH 52"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in MATH 52 is B+ (3.079 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=MATH%3B114500",
+  "source_title": "Berkeleytime grade distribution: MATH 52",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "MATH 55"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in MATH 55 is B+ (3.063 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=MATH%3B114708",
+  "source_title": "Berkeleytime grade distribution: MATH 55",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "MATH 56"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in MATH 56 is B+ (3.247 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=MATH%3B162988",
+  "source_title": "Berkeleytime grade distribution: MATH 56",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "MATH 110"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in MATH 110 is B (2.871 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=MATH%3B114511",
+  "source_title": "Berkeleytime grade distribution: MATH 110",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "ELENG 64"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in ELENG 64 is B+ (3.153 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=ELENG%3B106328",
+  "source_title": "Berkeleytime grade distribution: ELENG 64",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "ELENG 66"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in ELENG 66 is B+ (3.230 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=ELENG%3B106327",
+  "source_title": "Berkeleytime grade distribution: ELENG 66",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "STAT 20"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in STAT 20 is B (2.982 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=STAT%3B122042",
+  "source_title": "Berkeleytime grade distribution: STAT 20",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "DATA 89"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in DATA 89 is B+ (3.132 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=DATA%3B167816",
+  "source_title": "Berkeleytime grade distribution: DATA 89",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "COMPSCI 61BL"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in COMPSCI 61BL is B+ (3.213 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=COMPSCI%3B104427",
+  "source_title": "Berkeleytime grade distribution: COMPSCI 61BL",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "STAT 133"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in STAT 133 is B+ (3.363 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=STAT%3B122022",
+  "source_title": "Berkeleytime grade distribution: STAT 133",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "STAT 150"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in STAT 150 is B+ (3.031 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=STAT%3B122025",
+  "source_title": "Berkeleytime grade distribution: STAT 150",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "STAT 151A"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in STAT 151A is B+ (3.186 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=STAT%3B122026",
+  "source_title": "Berkeleytime grade distribution: STAT 151A",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "STAT 152"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in STAT 152 is A (3.800 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=STAT%3B122028",
+  "source_title": "Berkeleytime grade distribution: STAT 152",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "STAT 153"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in STAT 153 is B+ (3.420 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=STAT%3B122029",
+  "source_title": "Berkeleytime grade distribution: STAT 153",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "STAT 154"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in STAT 154 is B+ (3.338 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=STAT%3B122030",
+  "source_title": "Berkeleytime grade distribution: STAT 154",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "STAT 155"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in STAT 155 is B (2.999 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=STAT%3B122031",
+  "source_title": "Berkeleytime grade distribution: STAT 155",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "STAT 158"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in STAT 158 is B+ (3.173 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=STAT%3B122034",
+  "source_title": "Berkeleytime grade distribution: STAT 158",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "STAT 159"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in STAT 159 is A (3.789 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=STAT%3B122035",
+  "source_title": "Berkeleytime grade distribution: STAT 159",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "STAT 165"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in STAT 165 is A- (3.695 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=STAT%3B163483",
+  "source_title": "Berkeleytime grade distribution: STAT 165",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "COMPSCI 160"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in COMPSCI 160 is A- (3.549 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=COMPSCI%3B104274",
+  "source_title": "Berkeleytime grade distribution: COMPSCI 160",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "COMPSCI 161"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in COMPSCI 161 is B+ (3.452 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=COMPSCI%3B104275",
+  "source_title": "Berkeleytime grade distribution: COMPSCI 161",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "COMPSCI 164"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in COMPSCI 164 is B+ (3.226 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=COMPSCI%3B104277",
+  "source_title": "Berkeleytime grade distribution: COMPSCI 164",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "COMPSCI 168"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in COMPSCI 168 is A- (3.558 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=COMPSCI%3B104279",
+  "source_title": "Berkeleytime grade distribution: COMPSCI 168",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "COMPSCI 169A"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in COMPSCI 169A is A- (3.575 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=COMPSCI%3B159628",
+  "source_title": "Berkeleytime grade distribution: COMPSCI 169A",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "COMPSCI 184"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in COMPSCI 184 is B+ (3.449 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=COMPSCI%3B104285",
+  "source_title": "Berkeleytime grade distribution: COMPSCI 184",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "DATA 144"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in DATA 144 is A (3.785 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=DATA%3B158608",
+  "source_title": "Berkeleytime grade distribution: DATA 144",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "DATA 145"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in DATA 145 is B+ (3.487 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=DATA%3B166752",
+  "source_title": "Berkeleytime grade distribution: DATA 145",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "DATA C88C"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in DATA C88C is B+ (3.235 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=DATA%3B125364",
+  "source_title": "Berkeleytime grade distribution: DATA C88C",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "COMPSCI 61A"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in COMPSCI 61A is B+ (3.117 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=COMPSCI%3B104424",
+  "source_title": "Berkeleytime grade distribution: COMPSCI 61A",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "COMPSCI 61B"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in COMPSCI 61B is B+ (3.348 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=COMPSCI%3B104426",
+  "source_title": "Berkeleytime grade distribution: COMPSCI 61B",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "COMPSCI 61C"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in COMPSCI 61C is B+ (3.186 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=COMPSCI%3B104428",
+  "source_title": "Berkeleytime grade distribution: COMPSCI 61C",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "COMPSCI 70"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in COMPSCI 70 is B+ (3.162 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=COMPSCI%3B104433",
+  "source_title": "Berkeleytime grade distribution: COMPSCI 70",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "COMPSCI 170"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in COMPSCI 170 is B+ (3.314 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=COMPSCI%3B104281",
+  "source_title": "Berkeleytime grade distribution: COMPSCI 170",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "COMPSCI 186"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in COMPSCI 186 is B+ (3.458 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=COMPSCI%3B104286",
+  "source_title": "Berkeleytime grade distribution: COMPSCI 186",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "COMPSCI 188"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in COMPSCI 188 is B+ (3.429 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=COMPSCI%3B104287",
+  "source_title": "Berkeleytime grade distribution: COMPSCI 188",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "COMPSCI 189"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in COMPSCI 189 is B+ (3.404 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=COMPSCI%3B104288",
+  "source_title": "Berkeleytime grade distribution: COMPSCI 189",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "DATA C8"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in DATA C8 is B+ (3.258 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=DATA%3B124567",
+  "source_title": "Berkeleytime grade distribution: DATA C8",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "DATA C100"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in DATA C100 is B+ (3.263 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=DATA%3B148047",
+  "source_title": "Berkeleytime grade distribution: DATA C100",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "DATA C102"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in DATA C102 is B+ (3.414 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=DATA%3B158326",
+  "source_title": "Berkeleytime grade distribution: DATA C102",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "DATA C140"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in DATA C140 is B (2.803 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=DATA%3B148015",
+  "source_title": "Berkeleytime grade distribution: DATA C140",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "DATA C182"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in DATA C182 is A- (3.690 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=DATA%3B157126",
+  "source_title": "Berkeleytime grade distribution: DATA C182",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "EECS 126"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in EECS 126 is B+ (3.390 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=EECS%3B154316",
+  "source_title": "Berkeleytime grade distribution: EECS 126",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "EECS 127"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in EECS 127 is B+ (3.240 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=EECS%3B106302",
+  "source_title": "Berkeleytime grade distribution: EECS 127",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "MATH 53"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in MATH 53 is B (2.936 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=MATH%3B114702",
+  "source_title": "Berkeleytime grade distribution: MATH 53",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "MATH 54"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in MATH 54 is B+ (3.049 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=MATH%3B114705",
+  "source_title": "Berkeleytime grade distribution: MATH 54",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "STAT 134"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in STAT 134 is B (2.843 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=STAT%3B122023",
+  "source_title": "Berkeleytime grade distribution: STAT 134",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "STAT 135"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in STAT 135 is B (2.878 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=STAT%3B122024",
+  "source_title": "Berkeleytime grade distribution: STAT 135",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "COMPSCI 162"
+  ],
+  "subjects": [],
+  "topic": "grades",
+  "summary": "Across all semesters and instructors on record, the average grade in COMPSCI 162 is B+ (3.461 on a 4.0 scale), according to Berkeleytime, which sources grade data from Berkeley's CalAnswers database.",
+  "source_kind": "grade_data",
+  "scope": "aggregate",
+  "source_url": "https://berkeleytime.com/grades?input=COMPSCI%3B104276",
+  "source_title": "Berkeleytime grade distribution: COMPSCI 162",
+  "term": "All semesters on record",
+  "collected_at": "2026-12-18T01:40:00Z"
+ },
+ {
+  "course_codes": [
+   "COMPSCI 61A"
+  ],
+  "subjects": [],
+  "topic": "workload",
+  "summary": "HKN's student guide estimates 3-4 hours a week outside class, plus an extra 6-10 hours in project weeks; coursework is weekly coding assignments and labs, four projects (usually in pairs), two or three midterms and a final.",
+  "source_kind": "student_guide",
+  "scope": "aggregate",
+  "source_url": "https://hkn.eecs.berkeley.edu/courseguides/CS/61A",
+  "source_title": "HKN student course guide: COMPSCI 61A",
+  "term": "Guide last edited Summer 2020",
+  "collected_at": "2026-12-18T01:35:00Z"
+ },
+ {
+  "course_codes": [
+   "COMPSCI 61A"
+  ],
+  "subjects": [],
+  "topic": "preparation",
+  "summary": "The guide notes there is no formal programming prerequisite, but most students have some prior programming experience; CS 10 or Data 8 are lighter options, and most intended CS majors take 61A in their first semester.",
+  "source_kind": "student_guide",
+  "scope": "aggregate",
+  "source_url": "https://hkn.eecs.berkeley.edu/courseguides/CS/61A",
+  "source_title": "HKN student course guide: COMPSCI 61A",
+  "term": "Guide last edited Summer 2020",
+  "collected_at": "2026-12-18T01:35:00Z"
+ },
+ {
+  "course_codes": [
+   "COMPSCI 61B"
+  ],
+  "subjects": [],
+  "topic": "workload",
+  "summary": "HKN's guide estimates about 5 hours a week outside class, more when projects are assigned, and says most of the time goes into projects. It notes the workload has varied noticeably by professor.",
+  "source_kind": "student_guide",
+  "scope": "aggregate",
+  "source_url": "https://hkn.eecs.berkeley.edu/courseguides/CS/61B",
+  "source_title": "HKN student course guide: COMPSCI 61B",
+  "term": "Guide last edited Summer 2020",
+  "collected_at": "2026-12-18T01:35:00Z"
+ },
+ {
+  "course_codes": [
+   "COMPSCI 61B"
+  ],
+  "subjects": [],
+  "topic": "sequencing",
+  "summary": "The guide recommends taking 61B early, since most CS research and job opportunities expect data structures and algorithms.",
+  "source_kind": "student_guide",
+  "scope": "aggregate",
+  "source_url": "https://hkn.eecs.berkeley.edu/courseguides/CS/61B",
+  "source_title": "HKN student course guide: COMPSCI 61B",
+  "term": "Guide last edited Summer 2020",
+  "collected_at": "2026-12-18T01:35:00Z"
+ },
+ {
+  "course_codes": [
+   "COMPSCI 61C"
+  ],
+  "subjects": [],
+  "topic": "workload",
+  "summary": "HKN's guide says the two-week projects are what most students find hardest and can take significant time; homework takes about 2-4 hours each. It advises starting projects early because shared servers slow down near deadlines.",
+  "source_kind": "student_guide",
+  "scope": "aggregate",
+  "source_url": "https://hkn.eecs.berkeley.edu/courseguides/CS/61C",
+  "source_title": "HKN student course guide: COMPSCI 61C",
+  "term": "Guide last edited Summer 2020",
+  "collected_at": "2026-12-18T01:35:00Z"
+ },
+ {
+  "course_codes": [
+   "COMPSCI 70"
+  ],
+  "subjects": [],
+  "topic": "workload",
+  "summary": "HKN's guide describes a steady workload, with weekly problem sets taking 10-15 hours.",
+  "source_kind": "student_guide",
+  "scope": "aggregate",
+  "source_url": "https://hkn.eecs.berkeley.edu/courseguides/CS/70",
+  "source_title": "HKN student course guide: COMPSCI 70",
+  "term": "Guide last edited Spring 2023",
+  "collected_at": "2026-12-18T01:35:00Z"
+ },
+ {
+  "course_codes": [
+   "COMPSCI 70"
+  ],
+  "subjects": [],
+  "topic": "preparation",
+  "summary": "The guide recommends mathematical maturity, concretely a college-level math course such as Math 1A/1B, 16A/16B or linear algebra, and experience with math beyond plug-and-chug calculation.",
+  "source_kind": "student_guide",
+  "scope": "aggregate",
+  "source_url": "https://hkn.eecs.berkeley.edu/courseguides/CS/70",
+  "source_title": "HKN student course guide: COMPSCI 70",
+  "term": "Guide last edited Spring 2023",
+  "collected_at": "2026-12-18T01:35:00Z"
+ },
+ {
+  "course_codes": [
+   "COMPSCI 70"
+  ],
+  "subjects": [],
+  "topic": "sequencing",
+  "summary": "The guide suggests taking CS 70 soon after 61A because it is a prerequisite for many upper-division courses, including EECS 126, CS 161, CS 162, CS 188 and CS 189.",
+  "source_kind": "student_guide",
+  "scope": "aggregate",
+  "source_url": "https://hkn.eecs.berkeley.edu/courseguides/CS/70",
+  "source_title": "HKN student course guide: COMPSCI 70",
+  "term": "Guide last edited Spring 2023",
+  "collected_at": "2026-12-18T01:35:00Z"
+ },
+ {
+  "course_codes": [
+   "COMPSCI 170"
+  ],
+  "subjects": [],
+  "topic": "workload",
+  "summary": "HKN's guide estimates 10-15 hours a week on problem sets, with weekly problem sets, one programming assignment, two midterms and a final; it recommends starting early and forming a study group.",
+  "source_kind": "student_guide",
+  "scope": "aggregate",
+  "source_url": "https://hkn.eecs.berkeley.edu/courseguides/CS/170",
+  "source_title": "HKN student course guide: COMPSCI 170",
+  "term": "Guide last edited Summer 2020",
+  "collected_at": "2026-12-18T01:35:00Z"
+ },
+ {
+  "course_codes": [
+   "COMPSCI 188"
+  ],
+  "subjects": [],
+  "topic": "workload",
+  "summary": "HKN's guide estimates about 5 hours a week outside lecture and discussion; projects can be done with a partner and are described as straightforward and interesting.",
+  "source_kind": "student_guide",
+  "scope": "aggregate",
+  "source_url": "https://hkn.eecs.berkeley.edu/courseguides/CS/188",
+  "source_title": "HKN student course guide: COMPSCI 188",
+  "term": "Guide last edited Summer 2020",
+  "collected_at": "2026-12-18T01:35:00Z"
+ },
+ {
+  "course_codes": [
+   "COMPSCI 188"
+  ],
+  "subjects": [],
+  "topic": "preparation",
+  "summary": "The guide lists CS 61A, 61B and either CS 70 or Math 55 as background, and suggests taking 188 soon after CS 70 for its probability grounding; it can be taken alongside CS 170.",
+  "source_kind": "student_guide",
+  "scope": "aggregate",
+  "source_url": "https://hkn.eecs.berkeley.edu/courseguides/CS/188",
+  "source_title": "HKN student course guide: COMPSCI 188",
+  "term": "Guide last edited Summer 2020",
+  "collected_at": "2026-12-18T01:35:00Z"
+ },
+ {
+  "course_codes": [
+   "COMPSCI 189"
+  ],
+  "subjects": [],
+  "topic": "preparation",
+  "summary": "HKN's guide lists Math 53, linear algebra (Math 54, EECS 16A+16B or Math 110) and CS 70 or EECS 126 (or other discrete math and probability) as required background, strongly advises against taking 189 without them, and calls Data 100 and CS 188 beneficial.",
+  "source_kind": "student_guide",
+  "scope": "aggregate",
+  "source_url": "https://hkn.eecs.berkeley.edu/courseguides/CS/189",
+  "source_title": "HKN student course guide: COMPSCI 189",
+  "term": "Guide last edited Summer 2020",
+  "collected_at": "2026-12-18T01:35:00Z"
+ },
+ {
+  "course_codes": [
+   "COMPSCI 189"
+  ],
+  "subjects": [],
+  "topic": "workload",
+  "summary": "The guide estimates around 10 hours a week outside class, significantly more than CS 188, with coding homework taking 10-30 hours each; it describes the course as math-heavy with less support than CS 188.",
+  "source_kind": "student_guide",
+  "scope": "aggregate",
+  "source_url": "https://hkn.eecs.berkeley.edu/courseguides/CS/189",
+  "source_title": "HKN student course guide: COMPSCI 189",
+  "term": "Guide last edited Summer 2020",
+  "collected_at": "2026-12-18T01:35:00Z"
+ },
+ {
+  "course_codes": [
+   "COMPSCI 189"
+  ],
+  "subjects": [],
+  "topic": "sequencing",
+  "summary": "The guide says most students take 189 in junior or senior year after CS 188, and suggests EECS 127 for more depth on optimization.",
+  "source_kind": "student_guide",
+  "scope": "aggregate",
+  "source_url": "https://hkn.eecs.berkeley.edu/courseguides/CS/189",
+  "source_title": "HKN student course guide: COMPSCI 189",
+  "term": "Guide last edited Summer 2020",
+  "collected_at": "2026-12-18T01:35:00Z"
+ },
+ {
+  "course_codes": [
+   "COMPSCI 161"
+  ],
+  "subjects": [],
+  "topic": "workload",
+  "summary": "HKN's guide describes the overall workload as relatively low, except for one cryptography/file-storage project that it calls notoriously difficult; projects take 12+ hours.",
+  "source_kind": "student_guide",
+  "scope": "aggregate",
+  "source_url": "https://hkn.eecs.berkeley.edu/courseguides/CS/161",
+  "source_title": "HKN student course guide: COMPSCI 161",
+  "term": "Guide last edited Summer 2020",
+  "collected_at": "2026-12-18T01:35:00Z"
+ },
+ {
+  "course_codes": [
+   "COMPSCI 162"
+  ],
+  "subjects": [],
+  "topic": "workload",
+  "summary": "HKN's guide describes a large time commitment: about 20-30 hours per person per project in groups of four. It recommends pairing 162 with lighter classes and finding a compatible group early.",
+  "source_kind": "student_guide",
+  "scope": "aggregate",
+  "source_url": "https://hkn.eecs.berkeley.edu/courseguides/CS/162",
+  "source_title": "HKN student course guide: COMPSCI 162",
+  "term": "Guide last edited Summer 2020",
+  "collected_at": "2026-12-18T01:35:00Z"
+ },
+ {
+  "course_codes": [
+   "COMPSCI 186"
+  ],
+  "subjects": [],
+  "topic": "workload",
+  "summary": "HKN's guide estimates 10-20 hours per project across five projects and 2-5 hours per homework, and recommends taking 186 right after 61C.",
+  "source_kind": "student_guide",
+  "scope": "aggregate",
+  "source_url": "https://hkn.eecs.berkeley.edu/courseguides/CS/186",
+  "source_title": "HKN student course guide: COMPSCI 186",
+  "term": "Guide last edited Summer 2020",
+  "collected_at": "2026-12-18T01:35:00Z"
+ },
+ {
+  "course_codes": [
+   "COMPSCI 164"
+  ],
+  "subjects": [],
+  "topic": "workload",
+  "summary": "HKN's guide estimates about 15-20 hours a week, with about seven solo programming assignments.",
+  "source_kind": "student_guide",
+  "scope": "aggregate",
+  "source_url": "https://hkn.eecs.berkeley.edu/courseguides/CS/164",
+  "source_title": "HKN student course guide: COMPSCI 164",
+  "term": "Guide last edited Summer 2020",
+  "collected_at": "2026-12-18T01:35:00Z"
+ },
+ {
+  "course_codes": [
+   "COMPSCI 168"
+  ],
+  "subjects": [],
+  "topic": "workload",
+  "summary": "HKN's guide calls 168 a relatively light CS class that can be paired with heavier ones and taken as early as sophomore year after 61B.",
+  "source_kind": "student_guide",
+  "scope": "aggregate",
+  "source_url": "https://hkn.eecs.berkeley.edu/courseguides/CS/168",
+  "source_title": "HKN student course guide: COMPSCI 168",
+  "term": "Guide last edited Summer 2020",
+  "collected_at": "2026-12-18T01:35:00Z"
+ },
+ {
+  "course_codes": [
+   "COMPSCI 169A"
+  ],
+  "subjects": [],
+  "topic": "workload",
+  "summary": "HKN's guide says the time commitment varies significantly with your project group; the course centers on a team project rather than exams.",
+  "source_kind": "student_guide",
+  "scope": "aggregate",
+  "source_url": "https://hkn.eecs.berkeley.edu/courseguides/CS/169",
+  "source_title": "HKN student course guide: COMPSCI 169A",
+  "term": "Guide last edited Summer 2020",
+  "collected_at": "2026-12-18T01:35:00Z"
+ },
+ {
+  "course_codes": [
+   "COMPSCI 160"
+  ],
+  "subjects": [],
+  "topic": "workload",
+  "summary": "HKN's guide describes a relatively large time commitment with an ongoing project or design assignment at all times and heavily group-based work.",
+  "source_kind": "student_guide",
+  "scope": "aggregate",
+  "source_url": "https://hkn.eecs.berkeley.edu/courseguides/CS/160",
+  "source_title": "HKN student course guide: COMPSCI 160",
+  "term": "Guide last edited Summer 2020",
+  "collected_at": "2026-12-18T01:35:00Z"
+ },
+ {
+  "course_codes": [
+   "COMPSCI 184"
+  ],
+  "subjects": [],
+  "topic": "workload",
+  "summary": "HKN's guide estimates about 10 hours per project plus 10+ hours of debugging; it advises having some C++ experience, reviewing linear algebra, and not pairing 184 with another heavy project course.",
+  "source_kind": "student_guide",
+  "scope": "aggregate",
+  "source_url": "https://hkn.eecs.berkeley.edu/courseguides/CS/184",
+  "source_title": "HKN student course guide: COMPSCI 184",
+  "term": "Guide last edited Summer 2020",
+  "collected_at": "2026-12-18T01:35:00Z"
+ },
+ {
+  "course_codes": [
+   "ELENG 66"
+  ],
+  "subjects": [],
+  "topic": "workload",
+  "summary": "HKN's guide for EECS 16A (now ELENG 66) estimates about 6 hours a week on problem sets without prior linear algebra, less with it, plus weekly labs; it suggests taking 16B the semester right after.",
+  "source_kind": "student_guide",
+  "scope": "aggregate",
+  "source_url": "https://hkn.eecs.berkeley.edu/courseguides/EE/16A",
+  "source_title": "HKN student course guide: ELENG 66",
+  "term": "Guide last edited Summer 2020",
+  "collected_at": "2026-12-18T01:35:00Z"
+ },
+ {
+  "course_codes": [
+   "ELENG 64"
+  ],
+  "subjects": [],
+  "topic": "workload",
+  "summary": "HKN's guide for EECS 16B (now ELENG 64) describes a time commitment comparable to or slightly greater than 16A, with homework taking about 6-8 hours and more involved labs.",
+  "source_kind": "student_guide",
+  "scope": "aggregate",
+  "source_url": "https://hkn.eecs.berkeley.edu/courseguides/EE/16B",
+  "source_title": "HKN student course guide: ELENG 64",
+  "term": "Guide last edited Summer 2020",
+  "collected_at": "2026-12-18T01:35:00Z"
+ },
+ {
+  "course_codes": [
+   "EECS 126"
+  ],
+  "subjects": [],
+  "topic": "workload",
+  "summary": "HKN's guide calls EECS 126 a very high-workload course and says to expect more than 10 hours a week on homework; it strongly recommends forming a study group.",
+  "source_kind": "student_guide",
+  "scope": "aggregate",
+  "source_url": "https://hkn.eecs.berkeley.edu/courseguides/EE/126",
+  "source_title": "HKN student course guide: EECS 126",
+  "term": "Guide last edited Summer 2020",
+  "collected_at": "2026-12-18T01:35:00Z"
+ },
+ {
+  "course_codes": [
+   "EECS 126"
+  ],
+  "subjects": [],
+  "topic": "preparation",
+  "summary": "The guide lists CS 70 or another introductory probability course, plus familiarity with linear algebra, as background.",
+  "source_kind": "student_guide",
+  "scope": "aggregate",
+  "source_url": "https://hkn.eecs.berkeley.edu/courseguides/EE/126",
+  "source_title": "HKN student course guide: EECS 126",
+  "term": "Guide last edited Summer 2020",
+  "collected_at": "2026-12-18T01:35:00Z"
+ },
+ {
+  "course_codes": [
+   "EECS 127"
+  ],
+  "subjects": [],
+  "topic": "preparation",
+  "summary": "HKN's guide calls linear algebra at the level of EECS 16B or Math 54 essential (Math 110 even better), expects CS 70-level proof experience, and recommends taking 127 before CS 189; problem sets take 6-20 hours a week.",
+  "source_kind": "student_guide",
+  "scope": "aggregate",
+  "source_url": "https://hkn.eecs.berkeley.edu/courseguides/EE/127",
+  "source_title": "HKN student course guide: EECS 127",
+  "term": "Guide last edited Summer 2020",
+  "collected_at": "2026-12-18T01:35:00Z"
+ },
+ {
+  "course_codes": [
+   "COMPSCI 70",
+   "MATH 55"
+  ],
+  "subjects": [],
+  "topic": "equivalence",
+  "summary": "HKN's student guides for CS 188, CS 161 and CS 162 list CS 70 or Math 55 as acceptable background.",
+  "source_kind": "student_guide",
+  "scope": "aggregate",
+  "source_url": "https://hkn.eecs.berkeley.edu/courseguides/CS/188",
+  "source_title": "HKN student course guide: COMPSCI 188",
+  "term": "Guide last edited Summer 2020",
+  "collected_at": "2026-12-18T01:35:00Z"
+ },
+ {
+  "course_codes": [
+   "COMPSCI 189"
+  ],
+  "subjects": [],
+  "topic": "preparation",
+  "summary": "The CS 189 course site (Fall 2026) says the course assumes strong math and programming preparation: MATH 53, MATH 54 or equivalent, and COMPSCI 70 or equivalent for probability and discrete math (including conditional probability and Bayes' rule), plus Python programming. It warns that students lacking this preparation are likely to struggle.",
+  "source_kind": "instructor_material",
+  "scope": "instructor",
+  "source_url": "https://eecs189.org/",
+  "source_title": "CS 189 course website",
+  "term": "Fall 2026",
+  "collected_at": "2026-12-17T23:50:00Z"
+ }
+]

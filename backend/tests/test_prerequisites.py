@@ -22,7 +22,7 @@ def test_logic(op,items,complete,completed,outcome):
     result=evaluate(Expression(op=op,items=items),Profile(completed_courses=completed,complete=complete))
     assert result.outcome==outcome
     assert result.children
-    assert 'not guaranteed' in result.disclaimer
+    assert 'enforcement' in result.disclaimer and 'guarantee' in result.disclaimer
 
 
 def test_missing_rule_is_unknown():
@@ -40,3 +40,9 @@ def test_invalid_expressions(payload):
 
 @pytest.mark.parametrize('code,expected',[('cs61a','COMPSCI 61A'),('HISTORY 7a','HISTORY 7A'),('data c100','DATA C100'),('el eng 16a','ELENG 16A')])
 def test_normalization(code,expected):assert normalize_code(code)==expected
+
+
+@pytest.mark.parametrize('raw,code',[('MATH54','MATH 54'),('math 1a','MATH 1A'),('MATH55X','MATH 55X'),('DATAC100','DATA C100'),
+  ('CS61A','COMPSCI 61A'),('STAT134','STAT 134'),('EECS16B','EECS 16B'),('MATH N1B','MATH N1B'),('el eng 16a','ELENG 16A'),('HISTORY C184D','HISTORY C184D')])
+def test_normalize_codes_without_spaces(raw,code):
+    assert normalize_code(raw)==code
