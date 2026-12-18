@@ -12,9 +12,9 @@ The previous Next.js/Express implementation, its original data and tests are pre
 - Session-only profile and multi-turn conversation; nothing is saved in localStorage, cookies, or a student database.
 - Gemini's four read-only tools: `get_course`, `search_courses`, `check_prerequisites`, `get_evidence`.
 - Bounded native tool calling, validated arguments, timeouts, and real SQL fallback when Gemini is unavailable.
-- Staging, review and explicit transactional publication; immutable published versions and source evidence.
+- Staging, review and transactional publication; direct database corrections with a full edit history.
 
-**Data status:** the 21 preserved course records are validated *candidates*, not automatically approved facts. The catalog is intentionally empty until a human reviews and publishes records. The `2026-2027` candidate year is an import assumption requiring review. Synthetic records are used only in isolated tests. No live seats, enrollment guarantees, grade inference, or degree audit is implemented.
+**Data status:** 21 courses were reviewed by Claude against the official 2026-2027 catalog on 2026-12-17 (`database/seeds/reviewed-2026-12-17.json`) and are ready to publish with `publish-file`; human spot-checks are pending (see `docs/ai-review-2026-12-17.md`). Synthetic records are used only in isolated tests. No live seats, enrollment guarantees, grade inference, or degree audit is implemented.
 
 ## Interactive local demo
 
@@ -62,7 +62,22 @@ Run in two terminals:
 
 Open http://localhost:8080. FastAPI's API documentation is at http://localhost:8000/docs. `frontend/js/config.js` uses `http://localhost:8000` only on localhost/127.0.0.1 port 8080, and otherwise uses the same origin. For a single local server, set `FRONTEND_DIR=frontend` when starting Uvicorn and open http://localhost:8000. Never put a key or database URL there.
 
-## Review and publish
+## AI review and direct database edits
+
+Course data can be reviewed by Claude against the official catalog and published in bulk; a human then spot-checks and corrects rows directly in the database. See [the 2026-12-17 AI review](docs/ai-review-2026-12-17.md).
+
+```sh
+.venv/bin/python scripts/manage.py migrate
+.venv/bin/python scripts/manage.py publish-file database/seeds/reviewed-2026-12-17.json --reviewer 'Claude (AI)'
+```
+
+`publish-file` stages and publishes every candidate in the file in one transaction. Students see AI-reviewed and human-reviewed courses the same way.
+
+**Correcting data:** edit rows directly (for example in the Supabase table editor, schema `navigator`): `course_versions` (title, description, units), `requirement_versions` (`raw_text`, `expression`), `course_aliases`, `evidence`. Changes are live immediately. Every update or delete is saved in `edit_history` with the old and new row, so nothing is lost. When you have checked a course, set its `course_versions.reviewed_by` to your name. Courses not yet checked by a person: `SELECT course_code FROM navigator.published_courses WHERE reviewed_by = 'Claude (AI)';`. To hide a course, set its evidence `verification_status` to `stale`.
+
+After editing an `expression` by hand, run `.venv/bin/python scripts/manage.py check`. A rule that does not parse is shown to students as "unknown" instead of failing.
+
+## Review and publish one candidate
 
 ```sh
 .venv/bin/python scripts/manage.py review 1

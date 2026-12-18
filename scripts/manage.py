@@ -11,6 +11,7 @@ import psycopg
 from psycopg import sql
 from psycopg.rows import dict_row
 from app.settings import Settings
+from app.models.contracts import Expression
 from app.services.ingestion import Candidate, stage, publish
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -35,6 +36,17 @@ def migrate(conn,schema='navigator'):
             conn.execute('INSERT INTO schema_migrations(name,checksum) VALUES(%s,%s)',(path.name,checksum))
 
 
+def check(conn):
+    """Report published rules that no longer parse (they are shown to students as unknown)."""
+    problems=[]
+    for row in conn.execute('''SELECT r.id,v.course_code,r.kind,r.expression FROM published_requirements r
+        JOIN published_courses v ON v.id=r.course_version_id ORDER BY v.course_code,r.id''').fetchall():
+        try: Expression.model_validate(row['expression'])
+        except ValueError as exc:
+            problems.append(f"requirement_versions.id={row['id']} {row['course_code']} {row['kind']}: {str(exc).splitlines()[0]}")
+    return problems
+
+
 def main():
     parser=argparse.ArgumentParser(description='Migrate, stage, inspect and explicitly publish academic records.')
     sub=parser.add_subparsers(dest='command',required=True)
@@ -45,8 +57,11 @@ def main():
     p=sub.add_parser('export');p.add_argument('id',type=int);p.add_argument('file')
     p=sub.add_parser('reject');p.add_argument('id',type=int);p.add_argument('--reviewer',required=True)
     p=sub.add_parser('publish');p.add_argument('id',type=int);p.add_argument('--reviewer',required=True);p.add_argument('--confirm-course',required=True)
+    p=sub.add_parser('publish-file',help='Stage and publish every candidate in a JSON file in one transaction')
+    p.add_argument('file');p.add_argument('--reviewer',required=True)
+    sub.add_parser('check',help='Validate published rules after direct database edits')
     args=parser.parse_args()
-    if args.command in ('validate','stage'):
+    if args.command in ('validate','stage','publish-file'):
         raw=json.loads(Path(args.file).read_text());raw=raw if isinstance(raw,list) else [raw]
         candidates=[Candidate.model_validate(c) for c in raw]
         if args.command=='validate':
@@ -73,6 +88,15 @@ def main():
             if result.rowcount!=1:raise ValueError('Candidate is not pending')
             print('Candidate rejected; original payload preserved.')
         elif args.command=='publish': print('Published version',publish(conn,args.id,args.reviewer,args.confirm_course))
+        elif args.command=='publish-file':
+            with conn.transaction():
+                for candidate in candidates:
+                    print(candidate.course_code,'-> published version',publish(conn,stage(conn,candidate),args.reviewer,candidate.course_code))
+        elif args.command=='check':
+            problems=check(conn)
+            for line in problems: print(line)
+            print(f'{len(problems)} problem(s) found.')
+            if problems: sys.exit(1)
         elif args.command=='status':
             print(json.dumps(conn.execute('SELECT status,count(*) FROM ingestion_candidates GROUP BY status').fetchall()))
             print('Published courses:',conn.execute('SELECT count(*) AS n FROM published_courses').fetchone()['n'])

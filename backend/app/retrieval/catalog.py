@@ -1,5 +1,16 @@
 """Parameterized structured SQL + PostgreSQL FTS; no LLM dependency."""
-from app.models.contracts import Course, Evidence, Requirement, normalize_code
+from pydantic import ValidationError
+from app.models.contracts import Course, Evidence, Expression, Requirement, normalize_code
+
+MALFORMED = {'op': 'unknown', 'reason': 'Stored rule could not be read. Check the official wording.'}
+
+
+def safe_expression(value):
+    """Rows can be edited by hand in the database; a malformed rule must degrade to unknown, not fail."""
+    try:
+        return Expression.model_validate(value).model_dump(exclude_none=True)
+    except (ValidationError, TypeError, ValueError):
+        return MALFORMED
 
 
 class Catalog:
@@ -32,7 +43,7 @@ class Catalog:
         return Course(id=row['id'],course_code=row['course_code'],title=row['title'],description=row['description'],
                       description_kind=row['description_kind'],units=row['units'],department=row['department_code'],
                       catalog_year=row['catalog_year'],revision=row['revision'],evidence=evidence,
-                      requirements=[Requirement(id=r['id'],kind=r['kind'],raw_text=r['raw_text'],expression=r['expression'],
+                      requirements=[Requirement(id=r['id'],kind=r['kind'],raw_text=r['raw_text'],expression=safe_expression(r['expression']),
                                                 evidence=self.evidence(r['evidence_id'],row['catalog_year'])) for r in requirements])
 
     def get(self, course_code, catalog_year):

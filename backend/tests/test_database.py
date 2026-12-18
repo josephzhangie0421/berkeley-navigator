@@ -49,18 +49,49 @@ def test_historical_versions_and_latest_published(database,candidate):
     assert repo.get('COMPSCI 170','2026-2027').id==second
 
 
-def test_immutable_published_facts(database,candidate):
+def test_direct_edits_are_recorded(database,candidate):
+    conn,pool,_=database;vid=approve(conn,candidate);repo=Catalog(pool)
+    conn.execute('UPDATE course_versions SET title=%s WHERE id=%s',('Corrected Algorithms',vid))
+    assert repo.get('COMPSCI 170','2026-2027').title=='Corrected Algorithms'
+    assert repo.search('Corrected','2026-2027')[0].id==vid
+    rule=conn.execute('SELECT id FROM requirement_versions WHERE course_version_id=%s',(vid,)).fetchone()['id']
+    conn.execute('UPDATE requirement_versions SET raw_text=%s WHERE id=%s',('COMPSCI 61B.',rule))
+    conn.execute('DELETE FROM course_aliases WHERE course_version_id=%s',(vid,))
+    rows=conn.execute('SELECT table_name,operation,old_row,new_row FROM edit_history ORDER BY id').fetchall()
+    assert [(r['table_name'],r['operation']) for r in rows]==[
+        ('course_versions','UPDATE'),('requirement_versions','UPDATE'),('course_aliases','DELETE')]
+    assert rows[0]['old_row']['title']=='Test Algorithms' and rows[0]['new_row']['title']=='Corrected Algorithms'
+    assert 'search_document' not in rows[0]['old_row']
+    assert rows[2]['new_row'] is None and rows[2]['old_row']['alias']=='COMPSCI 170'
+
+
+def test_no_op_update_not_recorded(database,candidate):
     conn,pool,_=database;vid=approve(conn,candidate)
-    eid=Catalog(pool).get('COMPSCI 170','2026-2027').evidence.id
-    for query,args in [
-      ('UPDATE course_versions SET title=%s WHERE id=%s',('bad',vid)),
-      ('DELETE FROM course_versions WHERE id=%s',(vid,)),
-      ('UPDATE requirement_versions SET raw_text=%s WHERE course_version_id=%s',('bad',vid)),
-      ('DELETE FROM course_aliases WHERE course_version_id=%s',(vid,)),
-      ('UPDATE evidence SET original_text=%s WHERE id=%s',('bad',eid)),
-      ('INSERT INTO course_aliases(course_version_id,alias) VALUES(%s,%s)',(vid,'CS 999'))]:
-        with pytest.raises(psycopg.Error):
-            with conn.transaction():conn.execute(query,args)
+    conn.execute('UPDATE course_versions SET title=title WHERE id=%s',(vid,))
+    assert conn.execute('SELECT count(*) AS n FROM edit_history').fetchone()['n']==0
+
+
+def test_unverifying_evidence_hides_course(database,candidate):
+    conn,pool,_=database;approve(conn,candidate);repo=Catalog(pool)
+    eid=repo.get('COMPSCI 170','2026-2027').evidence.id
+    conn.execute("UPDATE evidence SET verification_status='stale' WHERE id=%s",(eid,))
+    assert repo.get('COMPSCI 170','2026-2027') is None
+
+
+def test_malformed_edited_rule_degrades_to_unknown(database,candidate):
+    import importlib.util
+    from pathlib import Path
+    from psycopg.types.json import Jsonb
+    conn,pool,_=database;vid=approve(conn,candidate)
+    conn.execute('UPDATE requirement_versions SET expression=%s WHERE course_version_id=%s',(Jsonb({'op':'all','items':[]}),vid))
+    course=Catalog(pool).get('COMPSCI 170','2026-2027')
+    assert course.requirements[0].expression.op=='unknown'
+    result=ToolRunner(Catalog(pool),Profile(completed_courses=['CS61B','CS70'],complete=True),'2026-2027').execute(
+        'check_prerequisites',{'course_code':'CS170','catalog_year':'2026-2027'})
+    assert result['evaluation']['outcome']=='unknown'
+    spec=importlib.util.spec_from_file_location('manage',Path(__file__).resolve().parents[2]/'scripts/manage.py')
+    manage=importlib.util.module_from_spec(spec);spec.loader.exec_module(manage)
+    assert len(manage.check(conn))==1
 
 
 def test_atomic_publication_and_idempotent_staging(database,candidate):
@@ -101,7 +132,8 @@ def test_migrations_are_idempotent(database):
     spec=importlib.util.spec_from_file_location('manage',Path(__file__).resolve().parents[2]/'scripts/manage.py')
     manage=importlib.util.module_from_spec(spec);spec.loader.exec_module(manage)
     manage.migrate(conn,schema)
-    assert conn.execute('SELECT count(*) AS n FROM schema_migrations').fetchone()['n']==1
+    expected=len(list((Path(__file__).resolve().parents[2]/'database/migrations').glob('*.sql')))
+    assert conn.execute('SELECT count(*) AS n FROM schema_migrations').fetchone()['n']==expected==2
 
 
 def test_reader_views_exclude_drafts(database,candidate):

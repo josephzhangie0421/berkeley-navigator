@@ -1,0 +1,1294 @@
+[
+  {
+    "course_code": "COMPSCI 61A",
+    "department": "COMPSCI",
+    "title": "The Structure and Interpretation of Computer Programs",
+    "description": "An introduction to programming and computer science focused on abstraction techniques as means to manage program complexity. Techniques include procedural abstraction; control abstraction using recursion, higher-order functions, generators, and streams; data abstraction using interfaces, objects, classes, and generic operators; and language abstraction using interpreters and macros. The course exposes students to programming paradigms, including functional, object-oriented, and declarative approaches. It includes an introduction to asymptotic analysis of algorithms. There are several significant programming projects.",
+    "description_kind": "verbatim",
+    "units": "4",
+    "catalog_year": "2026-2027",
+    "aliases": [
+      "CS 61A",
+      "CS61A"
+    ],
+    "source": {
+      "url": "https://undergraduate.catalog.berkeley.edu/courses/1044241",
+      "title": "UC Berkeley Catalog — COMPSCI 61A",
+      "text": "COMPSCI 61A - The Structure and Interpretation of Computer Programs\nUnits: 4\nCourse Description: An introduction to programming and computer science focused on abstraction techniques as means to manage program complexity. Techniques include procedural abstraction; control abstraction using recursion, higher-order functions, generators, and streams; data abstraction using interfaces, objects, classes, and generic operators; and language abstraction using interpreters and macros. The course exposes students to programming paradigms, including functional, object-oriented, and declarative approaches. It includes an introduction to asymptotic analysis of algorithms. There are several significant programming projects.\nCourse Enrollment Requirement: MATH 1A (may be taken concurrently) or Math 10A or Math 16A.\nCourse Enrollment Requirement: Programming experience equivalent to that gained from a score of 3 or above on the Advanced Placement Computer Science exam.\nCredit Restrictions: Students will receive no credit for COMPSCI 61A after completing COMPSCI 47A, COMPSCI 61AS, or COMPSCI W61A.",
+      "collected_at": "2026-12-18T00:26:21.406Z",
+      "verification_status": "unverified"
+    },
+    "requirements": [
+      {
+        "kind": "prerequisite",
+        "raw_text": "MATH 1A (may be taken concurrently) or Math 10A or Math 16A.",
+        "expression": {
+          "op": "any",
+          "items": [
+            {
+              "op": "course",
+              "course": "MATH 1A"
+            },
+            {
+              "op": "course",
+              "course": "MATH 10A"
+            },
+            {
+              "op": "course",
+              "course": "MATH 16A"
+            },
+            {
+              "op": "unknown",
+              "reason": "MATH 1A may be taken concurrently. Concurrent enrollment is not checked."
+            }
+          ]
+        }
+      },
+      {
+        "kind": "prerequisite",
+        "raw_text": "Programming experience equivalent to that gained from a score of 3 or above on the Advanced Placement Computer Science exam.",
+        "expression": {
+          "op": "unknown",
+          "reason": "Programming experience cannot be checked."
+        }
+      },
+      {
+        "kind": "credit_restriction",
+        "raw_text": "Students will receive no credit for COMPSCI 61A after completing COMPSCI 47A, COMPSCI 61AS, or COMPSCI W61A.",
+        "expression": {
+          "op": "unknown",
+          "reason": "Credit restriction: informational, not an enrollment prerequisite."
+        }
+      }
+    ]
+  },
+  {
+    "course_code": "COMPSCI 61B",
+    "department": "COMPSCI",
+    "title": "Data Structures",
+    "description": "Fundamental dynamic data structures, including linear lists, queues, trees, and other linked structures; arrays strings, and hash tables. Storage management. Elementary principles of software engineering. Abstract data types. Algorithms for sorting and searching. Introduction to the Java programming language.",
+    "description_kind": "verbatim",
+    "units": "4",
+    "catalog_year": "2026-2027",
+    "aliases": [
+      "CS 61B",
+      "CS61B"
+    ],
+    "source": {
+      "url": "https://undergraduate.catalog.berkeley.edu/courses/1044261",
+      "title": "UC Berkeley Catalog — COMPSCI 61B",
+      "text": "COMPSCI 61B - Data Structures\nUnits: 4\nCourse Description: Fundamental dynamic data structures, including linear lists, queues, trees, and other linked structures; arrays strings, and hash tables. Storage management. Elementary principles of software engineering. Abstract data types. Algorithms for sorting and searching. Introduction to the Java programming language.\nCourse Enrollment Requirement: COMPSCI 61A, COMPSCI 88, or ENGIN 7.\nCredit Restrictions: Students will receive no credit for COMPSCI 61B after completing COMPSCI 61BL, or COMPSCI 47B.",
+      "collected_at": "2026-12-18T00:26:23.561Z",
+      "verification_status": "unverified"
+    },
+    "requirements": [
+      {
+        "kind": "prerequisite",
+        "raw_text": "COMPSCI 61A, COMPSCI 88, or ENGIN 7.",
+        "expression": {
+          "op": "any",
+          "items": [
+            {
+              "op": "course",
+              "course": "COMPSCI 61A"
+            },
+            {
+              "op": "course",
+              "course": "COMPSCI 88"
+            },
+            {
+              "op": "course",
+              "course": "DATA C88C"
+            },
+            {
+              "op": "course",
+              "course": "COMPSCI C88C"
+            },
+            {
+              "op": "course",
+              "course": "ENGIN 7"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "credit_restriction",
+        "raw_text": "Students will receive no credit for COMPSCI 61B after completing COMPSCI 61BL, or COMPSCI 47B.",
+        "expression": {
+          "op": "unknown",
+          "reason": "Credit restriction: informational, not an enrollment prerequisite."
+        }
+      }
+    ]
+  },
+  {
+    "course_code": "COMPSCI 61C",
+    "department": "COMPSCI",
+    "title": "Great Ideas of Computer Architecture (Machine Structures)",
+    "description": "The internal organization and operation of digital computers. Machine architecture, support for high-level languages (logic, arithmetic, instruction sequencing) and operating systems (I/O, interrupts, memory management, process switching). Elements of computer logic design. Tradeoffs involved in fundamental architectural design decisions.",
+    "description_kind": "verbatim",
+    "units": "4",
+    "catalog_year": "2026-2027",
+    "aliases": [
+      "CS 61C",
+      "CS61C"
+    ],
+    "source": {
+      "url": "https://undergraduate.catalog.berkeley.edu/courses/1044281",
+      "title": "UC Berkeley Catalog — COMPSCI 61C",
+      "text": "COMPSCI 61C - Great Ideas of Computer Architecture (Machine Structures)\nUnits: 4\nCourse Description: The internal organization and operation of digital computers. Machine architecture, support for high-level languages (logic, arithmetic, instruction sequencing) and operating systems (I/O, interrupts, memory management, process switching). Elements of computer logic design. Tradeoffs involved in fundamental architectural design decisions.\nCourse Enrollment Requirement: COMPSCI 61A\nCourse Enrollment Requirement: COMPSCI 61B or 61BL, or programming experience equivalent to that gained in 9C, 9F, or 9G.",
+      "collected_at": "2026-12-18T00:26:25.666Z",
+      "verification_status": "unverified"
+    },
+    "requirements": [
+      {
+        "kind": "prerequisite",
+        "raw_text": "COMPSCI 61A",
+        "expression": {
+          "op": "course",
+          "course": "COMPSCI 61A"
+        }
+      },
+      {
+        "kind": "prerequisite",
+        "raw_text": "COMPSCI 61B or 61BL, or programming experience equivalent to that gained in 9C, 9F, or 9G.",
+        "expression": {
+          "op": "any",
+          "items": [
+            {
+              "op": "course",
+              "course": "COMPSCI 61B"
+            },
+            {
+              "op": "course",
+              "course": "COMPSCI 61BL"
+            },
+            {
+              "op": "unknown",
+              "reason": "Equivalent programming experience cannot be checked."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "course_code": "COMPSCI 70",
+    "department": "COMPSCI",
+    "title": "Discrete Mathematics and Probability Theory",
+    "description": "Logic, infinity, and induction; applications include undecidability and stable marriage problem. Modular arithmetic and GCDs; applications include primality testing and cryptography. Polynomials; examples include error correcting codes and interpolation. Probability including sample spaces, independence, random variables, law of large numbers; examples include load balancing, existence arguments, Bayesian inference.",
+    "description_kind": "verbatim",
+    "units": "4",
+    "catalog_year": "2026-2027",
+    "aliases": [
+      "CS 70",
+      "CS70"
+    ],
+    "source": {
+      "url": "https://undergraduate.catalog.berkeley.edu/courses/1044331",
+      "title": "UC Berkeley Catalog — COMPSCI 70",
+      "text": "COMPSCI 70 - Discrete Mathematics and Probability Theory\nUnits: 4\nCourse Description: Logic, infinity, and induction; applications include undecidability and stable marriage problem. Modular arithmetic and GCDs; applications include primality testing and cryptography. Polynomials; examples include error correcting codes and interpolation. Probability including sample spaces, independence, random variables, law of large numbers; examples include load balancing, existence arguments, Bayesian inference.\nCourse Enrollment Requirement: Sophomore mathematical maturity, and programming experience equivalent to that gained in 3 or the Advanced Placement Computer Science A course.",
+      "collected_at": "2026-12-18T00:26:27.954Z",
+      "verification_status": "unverified"
+    },
+    "requirements": [
+      {
+        "kind": "prerequisite",
+        "raw_text": "Sophomore mathematical maturity, and programming experience equivalent to that gained in 3 or the Advanced Placement Computer Science A course.",
+        "expression": {
+          "op": "unknown",
+          "reason": "Mathematical maturity and programming experience cannot be checked. The official sentence appears garbled (\"gained in 3\")."
+        }
+      }
+    ]
+  },
+  {
+    "course_code": "COMPSCI 170",
+    "department": "COMPSCI",
+    "title": "Efficient Algorithms and Intractable Problems",
+    "description": "Concept and basic techniques in the design and analysis of algorithms; models of computation; lower bounds; algorithms for optimum search trees, balanced trees and UNION-FIND algorithms; numerical and algebraic algorithms; combinatorial algorithms. Turing machines, how to count steps, deterministic and nondeterministic Turing machines, NP-completeness. Unsolvable and intractable problems.",
+    "description_kind": "verbatim",
+    "units": "4",
+    "catalog_year": "2026-2027",
+    "aliases": [
+      "CS 170",
+      "CS170"
+    ],
+    "source": {
+      "url": "https://undergraduate.catalog.berkeley.edu/courses/1042811",
+      "title": "UC Berkeley Catalog — COMPSCI 170",
+      "text": "COMPSCI 170 - Efficient Algorithms and Intractable Problems\nUnits: 4\nCourse Description: Concept and basic techniques in the design and analysis of algorithms; models of computation; lower bounds; algorithms for optimum search trees, balanced trees and UNION-FIND algorithms; numerical and algebraic algorithms; combinatorial algorithms. Turing machines, how to count steps, deterministic and nondeterministic Turing machines, NP-completeness. Unsolvable and intractable problems.\nCourse Enrollment Requirement: COMPSCI 61B and COMPSCI 70.",
+      "collected_at": "2026-12-18T00:26:30.155Z",
+      "verification_status": "unverified"
+    },
+    "requirements": [
+      {
+        "kind": "prerequisite",
+        "raw_text": "COMPSCI 61B and COMPSCI 70.",
+        "expression": {
+          "op": "all",
+          "items": [
+            {
+              "op": "course",
+              "course": "COMPSCI 61B"
+            },
+            {
+              "op": "course",
+              "course": "COMPSCI 70"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "course_code": "COMPSCI 186",
+    "department": "COMPSCI",
+    "title": "Introduction to Database Systems",
+    "description": "Access methods and file systems to facilitate data access. Hierarchical, network, relational, and object-oriented data models. Query languages for models. Embedding query languages in programming languages. Database services including protection, integrity control, and alternative views of data. High-level interfaces including application generators, browsers, and report writers. Introduction to transaction processing. Database system implementation to be done as term project.",
+    "description_kind": "verbatim",
+    "units": "4",
+    "catalog_year": "2026-2027",
+    "aliases": [
+      "CS 186",
+      "CS186"
+    ],
+    "source": {
+      "url": "https://undergraduate.catalog.berkeley.edu/courses/1042861",
+      "title": "UC Berkeley Catalog — COMPSCI 186",
+      "text": "COMPSCI 186 - Introduction to Database Systems\nUnits: 4\nCourse Description: Access methods and file systems to facilitate data access. Hierarchical, network, relational, and object-oriented data models. Query languages for models. Embedding query languages in programming languages. Database services including protection, integrity control, and alternative views of data. High-level interfaces including application generators, browsers, and report writers. Introduction to transaction processing. Database system implementation to be done as term project.\nCourse Enrollment Requirement: COMPSCI 61C or COMPSCI 47C\nCourse Enrollment Requirement: COMPSCI 47C may be taken as a co-requisite for transfer students.\nCredit Restrictions: Students will receive no credit for COMPSCI 186 after completing COMPSCI W186.",
+      "collected_at": "2026-12-18T00:26:32.361Z",
+      "verification_status": "unverified"
+    },
+    "requirements": [
+      {
+        "kind": "prerequisite",
+        "raw_text": "COMPSCI 61C or COMPSCI 47C\nCOMPSCI 47C may be taken as a co-requisite for transfer students.",
+        "expression": {
+          "op": "any",
+          "items": [
+            {
+              "op": "course",
+              "course": "COMPSCI 61C"
+            },
+            {
+              "op": "course",
+              "course": "COMPSCI 47C"
+            },
+            {
+              "op": "unknown",
+              "reason": "Transfer students may take COMPSCI 47C as a co-requisite. Concurrent enrollment is not checked."
+            }
+          ]
+        }
+      },
+      {
+        "kind": "credit_restriction",
+        "raw_text": "Students will receive no credit for COMPSCI 186 after completing COMPSCI W186.",
+        "expression": {
+          "op": "unknown",
+          "reason": "Credit restriction: informational, not an enrollment prerequisite."
+        }
+      }
+    ]
+  },
+  {
+    "course_code": "COMPSCI 188",
+    "department": "COMPSCI",
+    "title": "Introduction to Artificial Intelligence",
+    "description": "Ideas and techniques underlying the design of intelligent computer systems. Topics include search, game playing, knowledge representation, inference, planning, reasoning under uncertainty, machine learning, robotics, perception, and language understanding.",
+    "description_kind": "verbatim",
+    "units": "4",
+    "catalog_year": "2026-2027",
+    "aliases": [
+      "CS 188",
+      "CS188"
+    ],
+    "source": {
+      "url": "https://undergraduate.catalog.berkeley.edu/courses/1042871",
+      "title": "UC Berkeley Catalog — COMPSCI 188",
+      "text": "COMPSCI 188 - Introduction to Artificial Intelligence\nUnits: 4\nCourse Description: Ideas and techniques underlying the design of intelligent computer systems. Topics include search, game playing, knowledge representation, inference, planning, reasoning under uncertainty, machine learning, robotics, perception, and language understanding.\nCourse Enrollment Requirement: COMPSCI 61A, COMPSCI 61B, and COMPSCI 70.",
+      "collected_at": "2026-12-18T00:26:34.394Z",
+      "verification_status": "unverified"
+    },
+    "requirements": [
+      {
+        "kind": "prerequisite",
+        "raw_text": "COMPSCI 61A, COMPSCI 61B, and COMPSCI 70.",
+        "expression": {
+          "op": "all",
+          "items": [
+            {
+              "op": "course",
+              "course": "COMPSCI 61A"
+            },
+            {
+              "op": "course",
+              "course": "COMPSCI 61B"
+            },
+            {
+              "op": "course",
+              "course": "COMPSCI 70"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "course_code": "COMPSCI 189",
+    "department": "COMPSCI",
+    "title": "Introduction to Machine Learning",
+    "description": "Theoretical foundations, algorithms, methodologies, and applications for machine learning. Topics may include supervised methods for regression and classication (linear models, trees, neural networks, ensemble methods, instance-based methods); generative and discriminative probabilistic models; Bayesian parametric learning; density estimation and clustering; Bayesian networks; time series models; dimensionality reduction; programming projects covering a variety of real-world applications.",
+    "description_kind": "verbatim",
+    "units": "4",
+    "catalog_year": "2026-2027",
+    "aliases": [
+      "CS 189",
+      "CS189"
+    ],
+    "source": {
+      "url": "https://undergraduate.catalog.berkeley.edu/courses/1042881",
+      "title": "UC Berkeley Catalog — COMPSCI 189",
+      "text": "COMPSCI 189 - Introduction to Machine Learning\nUnits: 4\nCourse Description: Theoretical foundations, algorithms, methodologies, and applications for machine learning. Topics may include supervised methods for regression and classication (linear models, trees, neural networks, ensemble methods, instance-based methods); generative and discriminative probabilistic models; Bayesian parametric learning; density estimation and clustering; Bayesian networks; time series models; dimensionality reduction; programming projects covering a variety of real-world applications.\nCourse Enrollment Requirement: MATH 53 and MATH 54; and COMPSCI 70 or consent of instructor.",
+      "collected_at": "2026-12-18T00:26:37.141Z",
+      "verification_status": "unverified"
+    },
+    "requirements": [
+      {
+        "kind": "prerequisite",
+        "raw_text": "MATH 53 and MATH 54; and COMPSCI 70 or consent of instructor.",
+        "expression": {
+          "op": "any",
+          "items": [
+            {
+              "op": "all",
+              "items": [
+                {
+                  "op": "course",
+                  "course": "MATH 53"
+                },
+                {
+                  "op": "course",
+                  "course": "MATH 54"
+                },
+                {
+                  "op": "course",
+                  "course": "COMPSCI 70"
+                }
+              ]
+            },
+            {
+              "op": "unknown",
+              "reason": "Consent of instructor can substitute. Consent cannot be checked."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "course_code": "DATA C8",
+    "department": "DATA",
+    "title": "Foundations of Data Science",
+    "description": "Foundations of data science from three perspectives: inferential thinking, computational thinking, and real-world relevance. Given data arising from some real-world phenomenon, how does one analyze that data so as to understand that phenomenon? The course teaches critical concepts and skills in computer programming and statistical inference, in conjunction with hands-on analysis of real-world datasets, including economic data, document collections, geographical data, and social networks. It delves into social and legal issues surrounding data analysis, including issues of privacy and data ownership.",
+    "description_kind": "verbatim",
+    "units": "4",
+    "catalog_year": "2026-2027",
+    "aliases": [
+      "COMPSCI C8",
+      "STAT C8",
+      "INFO C8",
+      "Data 8",
+      "DATA 8"
+    ],
+    "source": {
+      "url": "https://undergraduate.catalog.berkeley.edu/courses/1245674",
+      "title": "UC Berkeley Catalog — DATA C8",
+      "text": "DATA C8 - Foundations of Data Science\nUnits: 4\nCourse Description: Foundations of data science from three perspectives: inferential thinking, computational thinking, and real-world relevance. Given data arising from some real-world phenomenon, how does one analyze that data so as to understand that phenomenon? The course teaches critical concepts and skills in computer programming and statistical inference, in conjunction with hands-on analysis of real-world datasets, including economic data, document collections, geographical data, and social networks. It delves into social and legal issues surrounding data analysis, including issues of privacy and data ownership.\nFormerly Known As: Computer Science C8/Statistics C8/Information C8\nCourse Enrollment Requirement: This course may be taken on its own, but students are encouraged to take it concurrently with a data science connector course (numbered 88 in a range of departments).\nCredit Restrictions: Students will receive no credit for DATA C8\\COMPSCI C8\\INFO C8\\STAT C8 after completing COMPSCI 8, or DATA 8.",
+      "collected_at": "2026-12-18T00:26:39.206Z",
+      "verification_status": "unverified"
+    },
+    "requirements": [
+      {
+        "kind": "prerequisite",
+        "raw_text": "This course may be taken on its own, but students are encouraged to take it concurrently with a data science connector course (numbered 88 in a range of departments).",
+        "expression": {
+          "op": "none",
+          "reason": "The official catalog states this course may be taken on its own."
+        }
+      },
+      {
+        "kind": "credit_restriction",
+        "raw_text": "Students will receive no credit for DATA C8\\COMPSCI C8\\INFO C8\\STAT C8 after completing COMPSCI 8, or DATA 8.",
+        "expression": {
+          "op": "unknown",
+          "reason": "Credit restriction: informational, not an enrollment prerequisite."
+        }
+      }
+    ]
+  },
+  {
+    "course_code": "DATA C88C",
+    "department": "DATA",
+    "title": "Computational Structures in Data Science",
+    "description": "Development of Computer Science topics appearing in Foundations of Data Science (C8); expands computational concepts and techniques of abstraction. Understanding the structures that underlie the programs, algorithms, and languages used in data science and elsewhere. Mastery of a particular programming language while studying general techniques for managing program complexity, e.g., functional, object-oriented, and declarative programming. Provides practical experience with composing larger systems through several significant programming projects.",
+    "description_kind": "verbatim",
+    "units": "3",
+    "catalog_year": "2026-2027",
+    "aliases": [
+      "COMPSCI C88C",
+      "COMPSCI 88",
+      "CS 88",
+      "Data 88C"
+    ],
+    "source": {
+      "url": "https://undergraduate.catalog.berkeley.edu/courses/1253643",
+      "title": "UC Berkeley Catalog — DATA C88C",
+      "text": "DATA C88C - Computational Structures in Data Science\nUnits: 3\nCourse Description: Development of Computer Science topics appearing in Foundations of Data Science (C8); expands computational concepts and techniques of abstraction. Understanding the structures that underlie the programs, algorithms, and languages used in data science and elsewhere. Mastery of a particular programming language while studying general techniques for managing program complexity, e.g., functional, object-oriented, and declarative programming. Provides practical experience with composing larger systems through several significant programming projects.\nFormerly Known As: Computer Science 88\n(No course enrollment requirement section shown.)\nCredit Restrictions: Students will receive no credit for DATA C88C after completing COMPSCI 61A.",
+      "collected_at": "2026-12-18T00:26:59.561Z",
+      "verification_status": "unverified"
+    },
+    "requirements": [
+      {
+        "kind": "credit_restriction",
+        "raw_text": "Students will receive no credit for DATA C88C after completing COMPSCI 61A.",
+        "expression": {
+          "op": "unknown",
+          "reason": "Credit restriction: informational, not an enrollment prerequisite."
+        }
+      }
+    ]
+  },
+  {
+    "course_code": "DATA C100",
+    "department": "DATA",
+    "title": "Principles & Techniques of Data Science",
+    "description": "In this course, students will explore the data science lifecycle, including question formulation, data collection and cleaning, exploratory data analysis and visualization, statistical inference and prediction, and decision-making. This class will focus on quantitative critical thinking and key principles and techniques needed to carry out this cycle. These include languages for transforming, querying and analyzing data; algorithms for machine learning methods including regression, classification and clustering; principles behind creating informative data visualizations; statistical concepts of measurement error and prediction; and techniques for scalable data processing.",
+    "description_kind": "verbatim",
+    "units": "4",
+    "catalog_year": "2026-2027",
+    "aliases": [
+      "COMPSCI C100",
+      "STAT C100",
+      "Data 100",
+      "DATA 100"
+    ],
+    "source": {
+      "url": "https://undergraduate.catalog.berkeley.edu/courses/1480472",
+      "title": "UC Berkeley Catalog — DATA C100",
+      "text": "DATA C100 - Principles & Techniques of Data Science\nUnits: 4\nCourse Description: In this course, students will explore the data science lifecycle, including question formulation, data collection and cleaning, exploratory data analysis and visualization, statistical inference and prediction, and decision-making. This class will focus on quantitative critical thinking and key principles and techniques needed to carry out this cycle. These include languages for transforming, querying and analyzing data; algorithms for machine learning methods including regression, classification and clustering; principles behind creating informative data visualizations; statistical concepts of measurement error and prediction; and techniques for scalable data processing.\nFormerly Known As: Statistics C100/Computer Science C100\nCourse Enrollment Requirement: DATA C8 or STAT 20 with a C- or better, or Pass; and COMPSCI 61A, COMPSCI/DATA C88C, or ENGIN 7 with a C- or better, or Pass; Corequisite: MATH 54, 56, 110, ELENG 66, PHYSICS 89 or equivalent linear algebra (C- or better, or Pass, required if completed prior to Data C100).\nCredit Restrictions: Students will receive no credit for DATA C100\\STAT C100\\COMPSCI C100 after completing DATA 100.",
+      "collected_at": "2026-12-18T00:26:43.304Z",
+      "verification_status": "unverified"
+    },
+    "requirements": [
+      {
+        "kind": "prerequisite",
+        "raw_text": "DATA C8 or STAT 20 with a C- or better, or Pass; and COMPSCI 61A, COMPSCI/DATA C88C, or ENGIN 7 with a C- or better, or Pass;",
+        "expression": {
+          "op": "all",
+          "items": [
+            {
+              "op": "any",
+              "items": [
+                {
+                  "op": "course",
+                  "course": "DATA C8"
+                },
+                {
+                  "op": "course",
+                  "course": "COMPSCI C8"
+                },
+                {
+                  "op": "course",
+                  "course": "STAT C8"
+                },
+                {
+                  "op": "course",
+                  "course": "INFO C8"
+                },
+                {
+                  "op": "course",
+                  "course": "STAT 20"
+                }
+              ]
+            },
+            {
+              "op": "any",
+              "items": [
+                {
+                  "op": "course",
+                  "course": "COMPSCI 61A"
+                },
+                {
+                  "op": "course",
+                  "course": "DATA C88C"
+                },
+                {
+                  "op": "course",
+                  "course": "COMPSCI C88C"
+                },
+                {
+                  "op": "course",
+                  "course": "ENGIN 7"
+                }
+              ]
+            },
+            {
+              "op": "unknown",
+              "reason": "A grade of C- or better, or Pass, is required. Grades are not checked."
+            }
+          ]
+        }
+      },
+      {
+        "kind": "corequisite",
+        "raw_text": "Corequisite: MATH 54, 56, 110, ELENG 66, PHYSICS 89 or equivalent linear algebra (C- or better, or Pass, required if completed prior to Data C100).",
+        "expression": {
+          "op": "any",
+          "items": [
+            {
+              "op": "course",
+              "course": "MATH 54"
+            },
+            {
+              "op": "course",
+              "course": "MATH 56"
+            },
+            {
+              "op": "course",
+              "course": "MATH 110"
+            },
+            {
+              "op": "course",
+              "course": "ELENG 66"
+            },
+            {
+              "op": "course",
+              "course": "PHYSICS 89"
+            },
+            {
+              "op": "unknown",
+              "reason": "Equivalent linear algebra and concurrent enrollment are not checked."
+            }
+          ]
+        }
+      },
+      {
+        "kind": "credit_restriction",
+        "raw_text": "Students will receive no credit for DATA C100\\STAT C100\\COMPSCI C100 after completing DATA 100.",
+        "expression": {
+          "op": "unknown",
+          "reason": "Credit restriction: informational, not an enrollment prerequisite."
+        }
+      }
+    ]
+  },
+  {
+    "course_code": "DATA C102",
+    "department": "DATA",
+    "title": "Data, Inference, and Decisions",
+    "description": "This course develops the probabilistic foundations of inference in data science, and builds a comprehensive view of the modeling and decision-making life cycle in data science including its human, social, and ethical implications. Topics include: frequentist and Bayesian decision-making, permutation testing, false discovery rate, probabilistic interpretations of models, Bayesian hierarchical models, basics of experimental design, confidence intervals, causal inference, Thompson sampling, optimal control, Q-learning, differential privacy, clustering algorithms, recommendation systems and an introduction to machine learning tools including decision trees, neural networks and ensemble methods.",
+    "description_kind": "verbatim",
+    "units": "4",
+    "catalog_year": "2026-2027",
+    "aliases": [
+      "STAT 102",
+      "Data 102",
+      "DATA 102"
+    ],
+    "source": {
+      "url": "https://graduate.catalog.berkeley.edu/courses/1583262",
+      "title": "UC Berkeley Catalog — DATA C102",
+      "text": "DATA C102 - Data, Inference, and Decisions\nUnits: 4\nCourse Description: This course develops the probabilistic foundations of inference in data science, and builds a comprehensive view of the modeling and decision-making life cycle in data science including its human, social, and ethical implications. Topics include: frequentist and Bayesian decision-making, permutation testing, false discovery rate, probabilistic interpretations of models, Bayesian hierarchical models, basics of experimental design, confidence intervals, causal inference, Thompson sampling, optimal control, Q-learning, differential privacy, clustering algorithms, recommendation systems and an introduction to machine learning tools including decision trees, neural networks and ensemble methods.\nFormerly Known As: Statistics 102\nCourse Enrollment Requirement: Math 54 or 56 or 110 or Stat 89A or Physics 89 or both of ELENG 64 and ELENG 66 with a C- or better, or Pass; Data/Stat/CompSci C100 with a C- or better, or Pass; and any of EECS 126, Data/Stat C140, Stat 134, IndEng 172, Math 106 with a C- or better, or Pass. Data/Stat C140 or EECS 126 are preferred",
+      "collected_at": "2026-12-18T00:26:45.778Z",
+      "verification_status": "unverified"
+    },
+    "requirements": [
+      {
+        "kind": "prerequisite",
+        "raw_text": "Math 54 or 56 or 110 or Stat 89A or Physics 89 or both of ELENG 64 and ELENG 66 with a C- or better, or Pass; Data/Stat/CompSci C100 with a C- or better, or Pass; and any of EECS 126, Data/Stat C140, Stat 134, IndEng 172, Math 106 with a C- or better, or Pass.",
+        "expression": {
+          "op": "all",
+          "items": [
+            {
+              "op": "any",
+              "items": [
+                {
+                  "op": "course",
+                  "course": "MATH 54"
+                },
+                {
+                  "op": "course",
+                  "course": "MATH 56"
+                },
+                {
+                  "op": "course",
+                  "course": "MATH 110"
+                },
+                {
+                  "op": "course",
+                  "course": "STAT 89A"
+                },
+                {
+                  "op": "course",
+                  "course": "PHYSICS 89"
+                },
+                {
+                  "op": "all",
+                  "items": [
+                    {
+                      "op": "course",
+                      "course": "ELENG 64"
+                    },
+                    {
+                      "op": "course",
+                      "course": "ELENG 66"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "any",
+              "items": [
+                {
+                  "op": "course",
+                  "course": "DATA C100"
+                },
+                {
+                  "op": "course",
+                  "course": "STAT C100"
+                },
+                {
+                  "op": "course",
+                  "course": "COMPSCI C100"
+                }
+              ]
+            },
+            {
+              "op": "any",
+              "items": [
+                {
+                  "op": "course",
+                  "course": "EECS 126"
+                },
+                {
+                  "op": "course",
+                  "course": "DATA C140"
+                },
+                {
+                  "op": "course",
+                  "course": "STAT C140"
+                },
+                {
+                  "op": "course",
+                  "course": "STAT 134"
+                },
+                {
+                  "op": "course",
+                  "course": "INDENG 172"
+                },
+                {
+                  "op": "course",
+                  "course": "MATH 106"
+                }
+              ]
+            },
+            {
+              "op": "unknown",
+              "reason": "A grade of C- or better, or Pass, is required. Grades are not checked."
+            }
+          ]
+        }
+      },
+      {
+        "kind": "recommendation",
+        "raw_text": "Data/Stat C140 or EECS 126 are preferred",
+        "expression": {
+          "op": "any",
+          "items": [
+            {
+              "op": "course",
+              "course": "DATA C140"
+            },
+            {
+              "op": "course",
+              "course": "STAT C140"
+            },
+            {
+              "op": "course",
+              "course": "EECS 126"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "course_code": "DATA C140",
+    "department": "DATA",
+    "title": "Probability for Data Science",
+    "description": "An introduction to probability, emphasizing the combined use of mathematics and programming. Discrete and continuous families of distributions. Bounds and approximations. Transforms and convergence. Markov chains and Markov Chain Monte Carlo. Dependence, conditioning, Bayesian methods. Maximum likelihood, least squares prediction, the multivariate normal, and multiple regression. Random permutations, symmetry, and order statistics. Use of numerical computation, graphics, simulation, and computer algebra.",
+    "description_kind": "verbatim",
+    "units": "4",
+    "catalog_year": "2026-2027",
+    "aliases": [
+      "STAT C140",
+      "Data 140",
+      "DATA 140"
+    ],
+    "source": {
+      "url": "https://graduate.catalog.berkeley.edu/courses/1480152",
+      "title": "UC Berkeley Catalog — DATA C140",
+      "text": "DATA C140 - Probability for Data Science\nUnits: 4\nCourse Description: An introduction to probability, emphasizing the combined use of mathematics and programming. Discrete and continuous families of distributions. Bounds and approximations. Transforms and convergence. Markov chains and Markov Chain Monte Carlo. Dependence, conditioning, Bayesian methods. Maximum likelihood, least squares prediction, the multivariate normal, and multiple regression. Random permutations, symmetry, and order statistics. Use of numerical computation, graphics, simulation, and computer algebra.\nFormerly Known As: Statistics C140/Data Science, Undergraduate C140\nCourse Enrollment Requirement: DATA/COMPSCI/INFO/STAT C8, or both STAT 20 and one of COMPSCI 61A or COMPSCI/DATA C88C with C- or better, or Pass; and one year of calculus at the level of MATH 1A-1B or MATH 51-52 or higher, with C- or better, or Pass. Corequisite: MATH 54, MATH 56, ELENG 64, MATH 110 or equivalent linear algebra (C- or better, or Pass, required if completed prior to enrollment in Data/Stat C140).\nCredit Restrictions: Students will receive no credit for STAT C140 after completing STAT 134, or EECS 126.",
+      "collected_at": "2026-12-18T00:26:47.943Z",
+      "verification_status": "unverified"
+    },
+    "requirements": [
+      {
+        "kind": "prerequisite",
+        "raw_text": "DATA/COMPSCI/INFO/STAT C8, or both STAT 20 and one of COMPSCI 61A or COMPSCI/DATA C88C with C- or better, or Pass; and one year of calculus at the level of MATH 1A-1B or MATH 51-52 or higher, with C- or better, or Pass.",
+        "expression": {
+          "op": "all",
+          "items": [
+            {
+              "op": "any",
+              "items": [
+                {
+                  "op": "course",
+                  "course": "DATA C8"
+                },
+                {
+                  "op": "course",
+                  "course": "COMPSCI C8"
+                },
+                {
+                  "op": "course",
+                  "course": "STAT C8"
+                },
+                {
+                  "op": "course",
+                  "course": "INFO C8"
+                },
+                {
+                  "op": "all",
+                  "items": [
+                    {
+                      "op": "course",
+                      "course": "STAT 20"
+                    },
+                    {
+                      "op": "any",
+                      "items": [
+                        {
+                          "op": "course",
+                          "course": "COMPSCI 61A"
+                        },
+                        {
+                          "op": "course",
+                          "course": "DATA C88C"
+                        },
+                        {
+                          "op": "course",
+                          "course": "COMPSCI C88C"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "any",
+              "items": [
+                {
+                  "op": "all",
+                  "items": [
+                    {
+                      "op": "course",
+                      "course": "MATH 1A"
+                    },
+                    {
+                      "op": "course",
+                      "course": "MATH 1B"
+                    }
+                  ]
+                },
+                {
+                  "op": "all",
+                  "items": [
+                    {
+                      "op": "course",
+                      "course": "MATH 51"
+                    },
+                    {
+                      "op": "course",
+                      "course": "MATH 52"
+                    }
+                  ]
+                },
+                {
+                  "op": "unknown",
+                  "reason": "Higher-level calculus can substitute. Not checked."
+                }
+              ]
+            },
+            {
+              "op": "unknown",
+              "reason": "A grade of C- or better, or Pass, is required. Grades are not checked."
+            }
+          ]
+        }
+      },
+      {
+        "kind": "corequisite",
+        "raw_text": "Corequisite: MATH 54, MATH 56, ELENG 64, MATH 110 or equivalent linear algebra (C- or better, or Pass, required if completed prior to enrollment in Data/Stat C140).",
+        "expression": {
+          "op": "any",
+          "items": [
+            {
+              "op": "course",
+              "course": "MATH 54"
+            },
+            {
+              "op": "course",
+              "course": "MATH 56"
+            },
+            {
+              "op": "course",
+              "course": "ELENG 64"
+            },
+            {
+              "op": "course",
+              "course": "MATH 110"
+            },
+            {
+              "op": "unknown",
+              "reason": "Equivalent linear algebra and concurrent enrollment are not checked."
+            }
+          ]
+        }
+      },
+      {
+        "kind": "credit_restriction",
+        "raw_text": "Students will receive no credit for STAT C140 after completing STAT 134, or EECS 126.",
+        "expression": {
+          "op": "unknown",
+          "reason": "Credit restriction: informational, not an enrollment prerequisite."
+        }
+      }
+    ]
+  },
+  {
+    "course_code": "DATA C182",
+    "department": "DATA",
+    "title": "Designing, Visualizing and Understanding Deep Neural Networks",
+    "description": "Deep Networks have revolutionized computer vision, language technology, robotics and control. They have growing impact in many other areas of science and engineering. They do not however, follow a closed or compact set of theoretical principles. In Yann Lecun's words they require \"an interplay between intuitive insights, theoretical modeling,\npractical implementations, empirical studies, and scientific analyses.\" This course attempts to cover that ground.",
+    "description_kind": "verbatim",
+    "units": "4",
+    "catalog_year": "2026-2027",
+    "aliases": [
+      "COMPSCI 182",
+      "CS 182",
+      "CS182",
+      "Data 182"
+    ],
+    "source": {
+      "url": "https://undergraduate.catalog.berkeley.edu/courses/1571263",
+      "title": "UC Berkeley Catalog — DATA C182",
+      "text": "DATA C182 - Designing, Visualizing and Understanding Deep Neural Networks\nUnits: 4\nCourse Description: Deep Networks have revolutionized computer vision, language technology, robotics and control. They have growing impact in many other areas of science and engineering. They do not however, follow a closed or compact set of theoretical principles. In Yann Lecun's words they require \"an interplay between intuitive insights, theoretical modeling,\npractical implementations, empirical studies, and scientific analyses.\" This course attempts to cover that ground.\nFormerly Known As: Computer Science 182\nCourse Enrollment Requirement: MATH 53, MATH 54, and COMPSCI 61B\nCourse Enrollment Requirement: COMPSCI 70 or STAT 134\nCourse Enrollment Requirement: COMPSCI 189 is recommended.\nCredit Restrictions: Students will receive no credit for COMPSCI 182 after completing COMPSCI W182, or COMPSCI L182.",
+      "collected_at": "2026-12-18T00:27:01.532Z",
+      "verification_status": "unverified"
+    },
+    "requirements": [
+      {
+        "kind": "prerequisite",
+        "raw_text": "MATH 53, MATH 54, and COMPSCI 61B",
+        "expression": {
+          "op": "all",
+          "items": [
+            {
+              "op": "course",
+              "course": "MATH 53"
+            },
+            {
+              "op": "course",
+              "course": "MATH 54"
+            },
+            {
+              "op": "course",
+              "course": "COMPSCI 61B"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "prerequisite",
+        "raw_text": "COMPSCI 70 or STAT 134",
+        "expression": {
+          "op": "any",
+          "items": [
+            {
+              "op": "course",
+              "course": "COMPSCI 70"
+            },
+            {
+              "op": "course",
+              "course": "STAT 134"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "recommendation",
+        "raw_text": "COMPSCI 189 is recommended.",
+        "expression": {
+          "op": "course",
+          "course": "COMPSCI 189"
+        }
+      },
+      {
+        "kind": "credit_restriction",
+        "raw_text": "Students will receive no credit for COMPSCI 182 after completing COMPSCI W182, or COMPSCI L182.",
+        "expression": {
+          "op": "unknown",
+          "reason": "Credit restriction: informational, not an enrollment prerequisite."
+        }
+      }
+    ]
+  },
+  {
+    "course_code": "EECS 126",
+    "department": "EECS",
+    "title": "Probability and Random Processes",
+    "description": "This course covers the fundamentals of probability and random processes useful in fields such as networks, communication, signal processing, and control. Sample space, events, probability law. Conditional probability. Independence. Random variables. Distribution, density functions. Random vectors. Law of large numbers. Central limit theorem. Estimation and detection. Markov chains.",
+    "description_kind": "verbatim",
+    "units": "4",
+    "catalog_year": "2026-2027",
+    "aliases": [
+      "EE 126",
+      "ELENG 126"
+    ],
+    "source": {
+      "url": "https://undergraduate.catalog.berkeley.edu/courses/1543161",
+      "title": "UC Berkeley Catalog — EECS 126",
+      "text": "EECS 126 - Probability and Random Processes\nUnits: 4\nCourse Description: This course covers the fundamentals of probability and random processes useful in fields such as networks, communication, signal processing, and control. Sample space, events, probability law. Conditional probability. Independence. Random variables. Distribution, density functions. Random vectors. Law of large numbers. Central limit theorem. Estimation and detection. Markov chains.\nCourse Enrollment Requirement: COMPSCI 70 preferred but not required.\nCourse Enrollment Requirement: Familiarity with linear algebra.",
+      "collected_at": "2026-12-18T00:26:52.409Z",
+      "verification_status": "unverified"
+    },
+    "requirements": [
+      {
+        "kind": "recommendation",
+        "raw_text": "COMPSCI 70 preferred but not required.",
+        "expression": {
+          "op": "course",
+          "course": "COMPSCI 70"
+        }
+      },
+      {
+        "kind": "prerequisite",
+        "raw_text": "Familiarity with linear algebra.",
+        "expression": {
+          "op": "unknown",
+          "reason": "Familiarity with linear algebra cannot be checked."
+        }
+      }
+    ]
+  },
+  {
+    "course_code": "EECS 127",
+    "department": "EECS",
+    "title": "Optimization Models in Engineering",
+    "description": "This course offers an introduction to optimization models and their applications, ranging from machine learning and statistics to decision-making and control, with emphasis on numerically tractable problems, such as linear or constrained least-squares optimization.",
+    "description_kind": "verbatim",
+    "units": "4",
+    "catalog_year": "2026-2027",
+    "aliases": [
+      "EE 127"
+    ],
+    "source": {
+      "url": "https://undergraduate.catalog.berkeley.edu/courses/1063022",
+      "title": "UC Berkeley Catalog — EECS 127",
+      "text": "EECS 127 - Optimization Models in Engineering\nUnits: 4\nCourse Description: This course offers an introduction to optimization models and their applications, ranging from machine learning and statistics to decision-making and control, with emphasis on numerically tractable problems, such as linear or constrained least-squares optimization.\nCourse Enrollment Requirement: ELENG 64 and ELENG 66, or consent of instructor.",
+      "collected_at": "2026-12-18T00:27:43.606Z",
+      "verification_status": "unverified"
+    },
+    "requirements": [
+      {
+        "kind": "prerequisite",
+        "raw_text": "ELENG 64 and ELENG 66, or consent of instructor.",
+        "expression": {
+          "op": "any",
+          "items": [
+            {
+              "op": "all",
+              "items": [
+                {
+                  "op": "course",
+                  "course": "ELENG 64"
+                },
+                {
+                  "op": "course",
+                  "course": "ELENG 66"
+                }
+              ]
+            },
+            {
+              "op": "unknown",
+              "reason": "Consent of instructor can substitute. Consent cannot be checked."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "course_code": "MATH 53",
+    "department": "MATH",
+    "title": "Multivariable Calculus",
+    "description": "Parametric equations and polar coordinates. Vectors in 2- and 3-dimensional Euclidean spaces. Partial derivatives. Multiple integrals. Vector calculus. Theorems of Green, Gauss, and Stokes.",
+    "description_kind": "verbatim",
+    "units": "4",
+    "catalog_year": "2026-2027",
+    "aliases": [
+      "Math 53"
+    ],
+    "source": {
+      "url": "https://undergraduate.catalog.berkeley.edu/courses/1147021",
+      "title": "UC Berkeley Catalog — MATH 53",
+      "text": "MATH 53 - Multivariable Calculus\nUnits: 4\nCourse Description: Parametric equations and polar coordinates. Vectors in 2- and 3-dimensional Euclidean spaces. Partial derivatives. Multiple integrals. Vector calculus. Theorems of Green, Gauss, and Stokes.\nCourse Enrollment Requirement: MATH 52\nCourse Enrollment Requirement: Previously offered as 1B or N1B",
+      "collected_at": "2026-12-18T00:27:05.919Z",
+      "verification_status": "unverified"
+    },
+    "requirements": [
+      {
+        "kind": "prerequisite",
+        "raw_text": "MATH 52\nPreviously offered as 1B or N1B",
+        "expression": {
+          "op": "any",
+          "items": [
+            {
+              "op": "course",
+              "course": "MATH 52"
+            },
+            {
+              "op": "course",
+              "course": "MATH 1B"
+            },
+            {
+              "op": "course",
+              "course": "MATH N1B"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "course_code": "MATH 54",
+    "department": "MATH",
+    "title": "Linear Algebra and Differential Equations",
+    "description": "Basic linear algebra; matrix arithmetic and determinants. Vector spaces; inner product spaces. Eigenvalues and eigenvectors; orthogonality, symmetric matrices. Linear second-order differential equations; first-order systems with constant coefficients. Fourier series.",
+    "description_kind": "verbatim",
+    "units": "4",
+    "catalog_year": "2026-2027",
+    "aliases": [
+      "Math 54"
+    ],
+    "source": {
+      "url": "https://graduate.catalog.berkeley.edu/courses/1147051",
+      "title": "UC Berkeley Catalog — MATH 54",
+      "text": "MATH 54 - Linear Algebra and Differential Equations\nUnits: 4\nCourse Description: Basic linear algebra; matrix arithmetic and determinants. Vector spaces; inner product spaces. Eigenvalues and eigenvectors; orthogonality, symmetric matrices. Linear second-order differential equations; first-order systems with constant coefficients. Fourier series.\nCourse Enrollment Requirement: Mathematics 52 (previously 1B or N1B), 10B, or N10B.\nCredit Restrictions: Students will receive no credit for MATH 54 after completing MATH H54, MATH N54, MATH W54, or MATH 56.",
+      "collected_at": "2026-12-18T00:27:08.057Z",
+      "verification_status": "unverified"
+    },
+    "requirements": [
+      {
+        "kind": "prerequisite",
+        "raw_text": "Mathematics 52 (previously 1B or N1B), 10B, or N10B.",
+        "expression": {
+          "op": "any",
+          "items": [
+            {
+              "op": "course",
+              "course": "MATH 52"
+            },
+            {
+              "op": "course",
+              "course": "MATH 1B"
+            },
+            {
+              "op": "course",
+              "course": "MATH N1B"
+            },
+            {
+              "op": "course",
+              "course": "MATH 10B"
+            },
+            {
+              "op": "course",
+              "course": "MATH N10B"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "credit_restriction",
+        "raw_text": "Students will receive no credit for MATH 54 after completing MATH H54, MATH N54, MATH W54, or MATH 56.",
+        "expression": {
+          "op": "unknown",
+          "reason": "Credit restriction: informational, not an enrollment prerequisite."
+        }
+      }
+    ]
+  },
+  {
+    "course_code": "STAT 134",
+    "department": "STAT",
+    "title": "Concepts of Probability",
+    "description": "An introduction to probability, emphasizing concepts and applications. Conditional expectation, independence, laws of large numbers. Discrete and continuous random variables. Central limit theorem. Selected topics such as the Poisson process, Markov chains, characteristic functions.",
+    "description_kind": "verbatim",
+    "units": "4",
+    "catalog_year": "2026-2027",
+    "aliases": [
+      "Stat 134"
+    ],
+    "source": {
+      "url": "https://undergraduate.catalog.berkeley.edu/courses/1220231",
+      "title": "UC Berkeley Catalog — STAT 134",
+      "text": "STAT 134 - Concepts of Probability\nUnits: 4\nCourse Description: An introduction to probability, emphasizing concepts and applications. Conditional expectation, independence, laws of large numbers. Discrete and continuous random variables. Central limit theorem. Selected topics such as the Poisson process, Markov chains, characteristic functions.\nCourse Enrollment Requirement: One year of calculus.",
+      "collected_at": "2026-12-18T00:27:10.097Z",
+      "verification_status": "unverified"
+    },
+    "requirements": [
+      {
+        "kind": "prerequisite",
+        "raw_text": "One year of calculus.",
+        "expression": {
+          "op": "unknown",
+          "reason": "Calculus background cannot be checked from the wording \"one year of calculus\"."
+        }
+      }
+    ]
+  },
+  {
+    "course_code": "STAT 135",
+    "department": "STAT",
+    "title": "Concepts of Statistics",
+    "description": "A comprehensive survey course in statistical theory and methodology. Topics include descriptive statistics, maximum likelihood estimation, non-parametric methods, introduction to optimality, goodness-of-fit tests, analysis of variance, bootstrap and computer-intensive methods and least squares estimation. The laboratory includes computer-based data-analytic applications to science and engineering.",
+    "description_kind": "verbatim",
+    "units": "4",
+    "catalog_year": "2026-2027",
+    "aliases": [
+      "Stat 135"
+    ],
+    "source": {
+      "url": "https://undergraduate.catalog.berkeley.edu/courses/1220241",
+      "title": "UC Berkeley Catalog — STAT 135",
+      "text": "STAT 135 - Concepts of Statistics\nUnits: 4\nCourse Description: A comprehensive survey course in statistical theory and methodology. Topics include descriptive statistics, maximum likelihood estimation, non-parametric methods, introduction to optimality, goodness-of-fit tests, analysis of variance, bootstrap and computer-intensive methods and least squares estimation. The laboratory includes computer-based data-analytic applications to science and engineering.\nCourse Enrollment Requirement: STAT 134 or STAT 140; and MATH 54, EL ENG 16A, STAT 89A, MATH 110 or equivalent linear algebra. Strongly recommended corerequisite: STAT 133.",
+      "collected_at": "2026-12-18T00:27:12.251Z",
+      "verification_status": "unverified"
+    },
+    "requirements": [
+      {
+        "kind": "prerequisite",
+        "raw_text": "STAT 134 or STAT 140; and MATH 54, EL ENG 16A, STAT 89A, MATH 110 or equivalent linear algebra.",
+        "expression": {
+          "op": "all",
+          "items": [
+            {
+              "op": "any",
+              "items": [
+                {
+                  "op": "course",
+                  "course": "STAT 134"
+                },
+                {
+                  "op": "course",
+                  "course": "STAT 140"
+                }
+              ]
+            },
+            {
+              "op": "any",
+              "items": [
+                {
+                  "op": "course",
+                  "course": "MATH 54"
+                },
+                {
+                  "op": "course",
+                  "course": "ELENG 16A"
+                },
+                {
+                  "op": "course",
+                  "course": "STAT 89A"
+                },
+                {
+                  "op": "course",
+                  "course": "MATH 110"
+                },
+                {
+                  "op": "unknown",
+                  "reason": "Equivalent linear algebra is not checked."
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "kind": "recommendation",
+        "raw_text": "Strongly recommended corerequisite: STAT 133.",
+        "expression": {
+          "op": "course",
+          "course": "STAT 133"
+        }
+      }
+    ]
+  },
+  {
+    "course_code": "COMPSCI 162",
+    "department": "COMPSCI",
+    "title": "Operating Systems and System Programming",
+    "description": "Basic concepts of operating systems and system programming. Utility programs, subsystems, multiple-program systems. Processes, interprocess communication, and synchronization. Memory allocation, segmentation, paging. Loading and linking, libraries. Resource allocation, scheduling, performance evaluation. File systems, storage devices, I/O systems. Protection, security, and privacy.",
+    "description_kind": "verbatim",
+    "units": "4",
+    "catalog_year": "2026-2027",
+    "aliases": [
+      "CS 162",
+      "CS162"
+    ],
+    "source": {
+      "url": "https://undergraduate.catalog.berkeley.edu/courses/1042761",
+      "title": "UC Berkeley Catalog — COMPSCI 162",
+      "text": "COMPSCI 162 - Operating Systems and System Programming\nUnits: 4\nCourse Description: Basic concepts of operating systems and system programming. Utility programs, subsystems, multiple-program systems. Processes, interprocess communication, and synchronization. Memory allocation, segmentation, paging. Loading and linking, libraries. Resource allocation, scheduling, performance evaluation. File systems, storage devices, I/O systems. Protection, security, and privacy.\nCourse Enrollment Requirement: COMPSCI 61B, COMPSCI 61C, and COMPSCI 70.",
+      "collected_at": "2026-12-18T00:27:14.411Z",
+      "verification_status": "unverified"
+    },
+    "requirements": [
+      {
+        "kind": "prerequisite",
+        "raw_text": "COMPSCI 61B, COMPSCI 61C, and COMPSCI 70.",
+        "expression": {
+          "op": "all",
+          "items": [
+            {
+              "op": "course",
+              "course": "COMPSCI 61B"
+            },
+            {
+              "op": "course",
+              "course": "COMPSCI 61C"
+            },
+            {
+              "op": "course",
+              "course": "COMPSCI 70"
+            }
+          ]
+        }
+      }
+    ]
+  }
+]
