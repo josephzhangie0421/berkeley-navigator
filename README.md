@@ -12,9 +12,9 @@ The previous Next.js/Express implementation, its original data and tests are pre
 - Session-only profile and multi-turn conversation; nothing is saved in localStorage, cookies, or a student database.
 - Gemini's four read-only tools: `get_course`, `search_courses`, `check_prerequisites`, `get_evidence`.
 - Bounded native tool calling, validated arguments, timeouts, and real SQL fallback when Gemini is unavailable.
-- Staging, review and explicit transactional publication; immutable published versions and source evidence.
+- Staging, review and transactional publication; direct database corrections with a full edit history.
 
-**Data status:** the 21 preserved course records are validated *candidates*, not automatically approved facts. The catalog is intentionally empty until a human reviews and publishes records. The `2026-2027` candidate year is an import assumption requiring review. Synthetic records are used only in isolated tests. No live seats, enrollment guarantees, grade inference, or degree audit is implemented.
+**Data status:** 51 courses, 55 Class Search offerings and 87 informal-knowledge records were collected and AI-reviewed on 2026-12-17 and are ready to publish (see below). Human spot-checks are pending. Synthetic records are used only in isolated tests. No live seats, enrollment guarantees, grade inference, or degree audit is implemented.
 
 ## Interactive local demo
 
@@ -62,7 +62,32 @@ Run in two terminals:
 
 Open http://localhost:8080. FastAPI's API documentation is at http://localhost:8000/docs. `frontend/js/config.js` uses `http://localhost:8000` only on localhost/127.0.0.1 port 8080, and otherwise uses the same origin. For a single local server, set `FRONTEND_DIR=frontend` when starting Uvicorn and open http://localhost:8000. Never put a key or database URL there.
 
-## Review and publish
+## Knowledge sources and publishing
+
+Three kinds of data, all reviewed by Claude and published with `reviewed_by = 'Claude (AI)'`; people spot-check afterwards and correct rows directly in the database.
+
+| Data | File | Command |
+| --- | --- | --- |
+| Official catalog (51 CS, Data Science, Statistics and supporting courses, 2026-2027) | `database/seeds/reviewed-catalog.json` | `manage.py publish-file FILE --reviewer 'Claude (AI)'` |
+| Official class schedule (Berkeley Class Search: instructors, meeting times, official workload, class notes, enrollment rules, reserved-seat rules; Spring 2027, plus the latest term for courses not offered then) | `database/seeds/class-offerings-2026-12-17.jsonl` | `manage.py publish-offerings FILE --reviewer 'Claude (AI)'` |
+| Informal and practical knowledge (department enforcement policy, Berkeleytime grade data, HKN student course guides, instructor course sites) | `database/seeds/insights-2026-12-17.json` | `manage.py publish-insights FILE --reviewer 'Claude (AI)'` |
+
+```sh
+.venv/bin/python scripts/manage.py migrate
+.venv/bin/python scripts/manage.py publish-file database/seeds/reviewed-catalog.json --reviewer 'Claude (AI)'
+.venv/bin/python scripts/manage.py publish-offerings database/seeds/class-offerings-2026-12-17.jsonl --reviewer 'Claude (AI)'
+.venv/bin/python scripts/manage.py publish-insights database/seeds/insights-2026-12-17.json --reviewer 'Claude (AI)'
+```
+
+All three commands are idempotent. The class schedule stores no live seat, enrollment or waitlist counts. See [the 2026-12-17 AI review](docs/ai-review-2026-12-17.md) for method and judgment calls.
+
+**Correcting data:** edit rows directly (for example in the Supabase table editor, schema `navigator`): `course_versions`, `requirement_versions`, `course_aliases`, `evidence`, `class_offerings`, `course_insights`. Changes are live immediately and every update or delete is saved in `edit_history`. Set `status='hidden'` to hide an insight or offering; set an evidence row's `verification_status` to `stale` to hide a course. After editing an `expression` by hand, run `manage.py check`.
+
+## How answers work
+
+Gemini calls read-only tools (`get_course`, `search_courses`, `check_prerequisites`, `get_evidence`, `get_class_offerings`, `get_course_insights`) and then writes the answer. It may reason and recommend; factual statements carry citations: `[O#]` official catalog evidence, `[S#]` Class Search schedule data, `[I#]` informal knowledge. The server keeps only citations to records retrieved in that turn, removes URLs it did not retrieve, and flags course codes mentioned without retrieved data. Prerequisite checks report the official status separately from how enrollment is actually enforced. Documented former numbers and cross-listings (for example MATH 1A for MATH 51) count when checking prerequisites. Without a Gemini key the app runs in records-only mode.
+
+## Review and publish one candidate
 
 ```sh
 .venv/bin/python scripts/manage.py review 1

@@ -178,9 +178,9 @@ button:disabled {
 }
 #conversation {
   flex:1;
-  max-height:480px;
+  max-height:72vh;
   overflow:auto;
-  min-height:200px;
+  min-height:420px;
   padding:4px
 }
 .welcome {
@@ -352,3 +352,17 @@ aside {
 
 }
 
+/* Cited answers */
+.answer { line-height:1.55 }
+.answer sup { margin-left:1px }
+.answer sup a.cite { text-decoration:none; font-weight:bold; font-size:11px; padding:0 3px; border-radius:3px }
+a.cite.official, .tag.official { color:#1b4f72 }
+a.cite.schedule, .tag.schedule { color:#2e6b3a }
+a.cite.insight, .tag.insight { color:#8a5a12 }
+a.cite.official { background:#e3eef6 } a.cite.schedule { background:#e4f1e6 } a.cite.insight { background:#f7ecd9 }
+.citations { white-space:normal; font-size:12px; margin:10px 0 0; padding-left:20px; color:var(--muted) }
+.citations li { margin:2px 0 }
+.tag { font-weight:bold }
+.insights { border-top:3px solid #e2b866 }
+.inline-link { display:inline; color:inherit }
+#conversation { scroll-behavior:auto }

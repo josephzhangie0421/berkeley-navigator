@@ -16,7 +16,7 @@ try:
     with psycopg.connect(settings.migration_database_url or settings.database_url) as conn:
         conn.execute(sql.SQL('CREATE ROLE navigator_reader LOGIN PASSWORD {}').format(sql.Literal(password)))
         conn.execute('GRANT USAGE ON SCHEMA navigator TO navigator_reader')
-        conn.execute('GRANT SELECT ON navigator.published_courses,navigator.published_requirements,navigator.published_aliases,navigator.published_evidence TO navigator_reader')
+        conn.execute('GRANT SELECT ON navigator.published_courses,navigator.published_requirements,navigator.published_aliases,navigator.published_evidence,navigator.published_insights,navigator.published_offerings TO navigator_reader')
         conn.execute("ALTER ROLE navigator_reader SET search_path TO navigator,public")
         conn.execute("ALTER ROLE navigator_reader SET default_transaction_read_only TO on")
     print('Created restricted role. Configure the backend DATABASE_URL with this role privately; keep the owner URL only as MIGRATION_DATABASE_URL.')

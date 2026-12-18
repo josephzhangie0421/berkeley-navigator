@@ -10,7 +10,7 @@ Browser ES Modules (in-memory profile/history)
        -> Gemini SDK -> function-call proposals -> ToolRunner
 
 Official pages -> collector -> validated candidate JSON -> human review
-    -> publication transaction -> immutable course/requirement/evidence versions
+    -> publication transaction -> course/requirement/evidence versions (direct edits logged in edit_history)
 ```
 
 There is no LLM database connection, arbitrary SQL tool, write tool, permanent profile table, vector index, or external agent framework. The backend API never exposes ingestion or publication. Gemini receives the user's bounded conversation and retrieved evidence; the completed-course profile is held by the server's per-request tool runner and is not supplied as a mutable model argument.
@@ -19,7 +19,7 @@ There is no LLM database connection, arbitrary SQL tool, write tool, permanent p
 
 `departments` and `courses` are stable identities; arbitrary Berkeley subject codes are supported. `course_versions` contains catalog year, revision, text metadata, status and review/publication timestamps. `course_aliases` are version-scoped; historical aliases are not silently treated as universal academic equivalence. `requirement_versions` stores exact source text and a validated nested expression. Recommendations and credit restrictions are not prerequisites.
 
-`evidence` is a source snapshot with official HTTPS URL, title, original text, collection time, content hash and verification status. Course metadata and requirement rules each explicitly reference evidence. Publication can share a source snapshot; published snapshots and linked requirements/aliases cannot be changed or deleted. Changes become new revisions. An identity trigger also protects published course codes/departments.
+`evidence` is a source snapshot with official HTTPS URL, title, original text, collection time, content hash and verification status. Course metadata and requirement rules each explicitly reference evidence. Publication can share a source snapshot. Since migration 002, published rows may be corrected directly in the database; a trigger records the old and new row of every update/delete in `edit_history`. Re-publishing a candidate still creates a new revision. A version can only be published with verified evidence.
 
 `ingestion_candidates` holds validated proposals, content hashes, review state and the published-version reference. It is not available to the runtime reader. Future program/degree requirements can use a separate program/version relation with the same expression grammar; no degree facts are implied by the MVP schema.
 
